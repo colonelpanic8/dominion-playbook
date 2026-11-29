@@ -93,6 +93,22 @@ deck counts or finishing scores. Summarize the choice rather than narrating
 the deliberation. Use the levels below to choose what to report, then call
 `step`.
 
+Where `step` takes `why`, `plan`, `standing` and `read` (its arguments list
+them), they are where the report goes, so that whoever follows your game
+reads it beside your moves. Work a decision out as the levels say, then
+give its conclusion once, in the argument, not also before the call:
+
+- `why`, with a deck change or a choice between branches: what the deck is
+  short of, what you weighed and the pick, in at most 40 words.
+- `plan`: the game plan in a line, with the first `step` after a `NOTES`
+  line asks for it and again whenever you change it.
+- `standing` and `read`: the check-in (section 4), when a `NOTES` line asks
+  and whenever the position changes your read: ahead, even, behind or
+  unclear, then the deck's bottleneck and your response.
+
+Routine answers carry none of them, and no answer waits on one: under time
+pressure, answer.
+
 - **Routine**: no other answer could change the deck or this turn's
   result. Examples are playing Treasures when no card reacts to their
   order, ending a phase with nothing worth playing, or the only legal
