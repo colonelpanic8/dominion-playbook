@@ -47,8 +47,8 @@ not for play, and say so in their description. An agent playing a game must not 
     the deck for good, passes up a buy, or picks between branches.
   - `plan`: the deck the agent is building and how it wins. Given once, then whenever
     it changes.
-  - `standing`: how its game stands, one of `ahead`, `even`, `behind`, `unclear`.
-    Given with `read`.
+  - `standing`: how its game stands, one of `far behind`, `behind`, `even`, `ahead`,
+    `far ahead`, `unclear`. Given with `read`.
   - `read`: what most holds its deck back and what it will do about it.
 - `timeout_s`: seconds to wait for your next decision. Default 60. A producer may cap it,
   but must accept at least 300.
