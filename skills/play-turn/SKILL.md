@@ -272,5 +272,10 @@ evidence · response; combine into a sentence if little changed>
 the opponent would need>
 ```
 
+Where `step` takes `why`, `plan`, `standing` and `read`, the conclusions go
+there instead of in these lines (`play-game`, "Answer decisions"): Buy/gain
+and Trash/Exile in `why`, the Check-in as `standing` and `read`, a changed
+plan in `plan`.
+
 If the best line depends on unknown information, give the line for the
 likely case and say what would change it.

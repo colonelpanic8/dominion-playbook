@@ -13,7 +13,7 @@ a tool from this list a different meaning.
 | Tool | Arguments | Does |
 | --- | --- | --- |
 | `state` | `token?` | Whether there is a game, and if there is, the full view plus card text. |
-| `step` | `decision`, `indices?`, `name?`, `expect?`, `timeout_s?`, `token?` | Answers the open decision, waits for your next one, returns what changed. |
+| `step` | `decision`, `indices?`, `name?`, `expect?`, `why?`, `plan?`, `standing?`, `read?`, `timeout_s?`, `token?` | Answers the open decision, waits for your next one, returns what changed. |
 | `wait` | `timeout_s?`, `token?` | Waits for your next decision without answering, returns what changed. |
 | `new_game` | `kingdom?`, `landscapes?`, `bots?`, `players?` and producer extras | Starts a game, seats you, returns the full view. |
 | `cards` | `names` | Card text, types and current cost (the [glossary](README.md#glossary)). |
@@ -39,6 +39,17 @@ not for play, and say so in their description. An agent playing a game must not 
   field. `indices: []` chooses nothing. `name` only where the decision has `nameAny`.
   `expect` names what each index is meant to choose (`indices: [2], expect: ["Buy Silver"]`),
   and the producer's tool description tells agents to give it.
+- `why`, `plan`, `standing`, `read`: what the agent says of its game, for whoever
+  follows it. None is needed for an answer to be taken, and a producer never refuses an
+  answer over one; it may keep them, show them or drop them. Each text is at most 40
+  words.
+  - `why`: why this answer, with one that buys, gains, trashes or otherwise changes
+    the deck for good, passes up a buy, or picks between branches.
+  - `plan`: the deck the agent is building and how it wins. Given once, then whenever
+    it changes.
+  - `standing`: how its game stands, one of `ahead`, `even`, `behind`, `unclear`.
+    Given with `read`.
+  - `read`: what most holds its deck back and what it will do about it.
 - `timeout_s`: seconds to wait for your next decision. Default 60. A producer may cap it,
   but must accept at least 300.
 - `new_game`:
@@ -86,6 +97,12 @@ the text of every card arrives once, as it first appears.
 on the way to the next real one, in `step`, `wait` and `new_game`. The log shows what
 happened. A producer may also report each one as a line such as
 `AUTO d31: Cellar: discard any number of cards -> (nothing)`.
+
+**`NOTES`**: a producer that keeps the notes may ask for them, in a line before
+`DECISION` naming the ones it wants with the answer to that decision:
+`NOTES wanted with your next step: why (for a buy, gain or trash), standing and read.`
+It asks for `why` where an answer may change the deck, and sparingly for the others: a
+plan once, a read when the position has had time to change.
 
 **Endings.** A result whose wait ends without a decision ends with one of these lines:
 
