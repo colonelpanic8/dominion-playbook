@@ -103,8 +103,9 @@ give its conclusion once, in the argument, not also before the call:
 - `plan`: the game plan in a line, with the first `step` after a `NOTES`
   line asks for it and again whenever you change it.
 - `standing` and `read`: the check-in (section 4), when a `NOTES` line asks
-  and whenever the position changes your read: ahead, even, behind or
-  unclear, then the deck's bottleneck and your response.
+  and whenever the position changes your read: how you stand, from far
+  behind to far ahead or unclear, then the deck's bottleneck and your
+  response.
 
 Routine answers carry none of them, and no answer waits on one: under time
 pressure, answer.
