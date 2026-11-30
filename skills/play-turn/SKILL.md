@@ -235,10 +235,15 @@ Also:
   comparison shows the plan misread a card, say so and redo the plan.
 - Before a scoring buy, check the endgame (`context/strategy.md`, "Greening
   and the endgame"). Before gaining a Victory card, weigh its VP against
-  the later hands it will land in. A rough read is enough: how many
-  shuffles are left, and how much slack the deck has to hit its prices. A
-  spare Buy with leftover $ isn't a free point: before the endgame, a
-  useful card or nothing usually beats an Estate or an early Duchy. Once either player could end the game within a turn
+  the later hands it will land in, and how much slack the deck has to hit
+  its prices. A spare Buy with leftover $ isn't a free point: before the
+  endgame, a useful card or nothing usually beats an Estate or an early
+  Duchy. If your reason is that the card won't be drawn before the game
+  ends, write the count: turns until your next shuffle (cards in your draw
+  pile ÷ cards you draw a turn, with your draw played) against turns the
+  game has left (Provinces left ÷ Provinces both players take a turn, or
+  the nearest pile-out). If the game outlasts your next shuffle, the card
+  will be drawn, and it isn't free. Once either player could end the game within a turn
   or two, work out the scores after each option and what the opponent
   would need on their next turn to win. Then apply:
   - the Penultimate Province Rule and its exceptions, to those numbers;

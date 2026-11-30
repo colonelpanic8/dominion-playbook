@@ -847,6 +847,14 @@ how many shuffles are left and how much each hand needs every card.
   nothing, is usually better. Cheap VP is also fine when the game ends
   within about a shuffle, the point decides a close score, the card count
   is what scores, or the board takes away its cost.
+- **"It won't be drawn before the end" needs a count.** A gained card
+  waits for your next shuffle, then is in every shuffle after it. A big
+  draw pile doesn't mean that's far off: a deck that draws 8 cards a turn
+  gets through 22 in three turns. Compare turns until your next shuffle
+  with turns the game has left (Provinces left ÷ Provinces both players
+  take a turn, or the nearest pile-out). If the game lasts longer, the
+  card will land in your hands. Behind on points, it's worse: you need
+  your deck at its best for the turns left, not a point now.
 - **Some boards take away the cost.** Ask of each card on the board
   whether it keeps Victory cards out of your hands while they still score,
   or makes them useful when drawn. For example, a way to Exile a card from
