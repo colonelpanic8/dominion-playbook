@@ -241,6 +241,11 @@ In practice:
   deck makes").
 - A trasher that goes dead late in the game has usually already paid for
   itself.
+- **Trashing lowers the cost of temporary setup cards.** Starting junk isn't
+  the only thing a trasher removes: cards that do their job early and turn
+  dead later — a Potion once its targets are bought, an early Silver, or an
+  opener you outgrow — are much cheaper to take when your trasher can clean
+  them out afterward.
 - Thinning matters less where the deck wants many cards (card-count VP),
   where junk arrives faster than you can remove it, or where a board rule
   puts trashed cards back into players' decks (which also weakens cards that
@@ -786,11 +791,19 @@ cards out of it.
     plays it more often and wins the split. Junking makes engines less
     viable when the board's draw and thinning are too weak to keep up with
     the junk arriving.
-  - Thinning makes junk hurt less, since it can be trashed, but rarely
-    makes a junker worthless: the opponent still spends plays removing
-    junk instead of building. A junker can be worth skipping when their
-    thinning would remove the junk at little extra cost, or when your deck
-    can't spare the plays it takes.
+  - **Measure the trasher against the junker, don't treat "trashing exists"
+    as a pass.** Fast multi-card trashing (Chapel) clears Curses alongside
+    starting junk at little extra cost, which is when a junker — especially
+    one with a steep setup cost — can be worth skipping. Single-card
+    trashing does not make a junker harmless: every Curse removed spends a
+    trashing play that didn't thin Estates or Coppers, while an uncontested
+    junker keeps firing (a cantrip curser like Familiar spends no terminal
+    slot at all). When trashing is absent or slow, contesting the Curse
+    split matters far more than an all-kingdom card rating suggests, even
+    through a setup cost like Potion; and when trashing *is* present, a
+    junking deck can often trash its spent Potion once Curses empty. Don't
+    skip the straightforward line for a slower combo unless that combo
+    actually starts cursing before the opponent empties the pile.
   - Whether the opponent junks changes your plan too. An engine their
     junker would have shut down can become the best plan if they skip it.
   - You can ignore a junker only if your deck will draw itself before more
