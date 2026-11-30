@@ -851,10 +851,10 @@ how many shuffles are left and how much each hand needs every card.
   within about a shuffle, the point decides a close score, the card count
   is what scores, or the board takes away its cost.
 - **More of the game is left than it feels.** The first Provinces make
-  the end look close, but Provinces rarely go one per player per turn:
-  decks miss, and every green card either player adds slows both further.
-  With 6 Provinces left and both players greening, expect four or more
-  turns each, not three. Estimate turns left from the Provinces both
+  the end look close, but don't assume Provinces will go one per player
+  per turn: decks miss, and every green card either player adds slows both
+  further. 6 Provinces left can easily mean four or more turns each, not
+  three. Estimate turns left from the Provinces both
   players have actually taken over the last few turns, or the nearest
   pile-out, and when unsure assume the longer game.
 - **"It won't be drawn before the end" needs a count.** A gained card
