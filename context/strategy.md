@@ -123,17 +123,31 @@ play one terminal.
   room for about one per 13–16, and a deck that draws itself has room for
   one terminal in all, however big it is. Past the budget, a new terminal
   collides often enough that Treasure or a non-terminal is usually the
-  better gain, whether bought or gained.
+  better gain, whether bought or gained. A deck with no village plays at
+  most one terminal a turn, so in a four-turn pass it plays four at most;
+  with five terminals, at least one goes unplayed that pass.
 - **Slots are a budget.** Every terminal you add competes for the same
   slots, so a terminal is worth only what it adds over the best other use
   of the slot. A $2 terminal can cost you a turn's play of your draw card
   or your attack.
+- **What doesn't add a slot.** Drawing finds more terminals, not Actions
+  to play them. Putting a collided terminal back on the deck, ordering the
+  deck or setting a card up for next turn spreads terminals toward one a
+  turn, never past it. A stronger terminal takes the slot of one you own,
+  so it is worth only its margin over that card.
 - **Villages add slots, and non-terminals use none.** Treasures and
   *cantrips* (cards that give at least +1 Card and +1 Action, so they
   replace themselves) never collide. A cantrip's bonus (+$1, +Buy,
   trashing, an attack) is close to free: it costs a gain and a place in
   the deck, but no slot and no space in the hand. Its +1 Card is worth
-  nothing once you draw your whole deck.
+  nothing once you draw your whole deck. So a card wanted for what it is
+  (a type, a name, one more for a count, fodder) rather than what it does
+  should be a non-terminal when price, points and pile consequences are
+  comparable; late gains that score immediately on gain or by card count
+  can still justify a terminal that never gets played. On a board with no
+  village, non-terminal Actions are the Actions a deck can reliably play
+  in quantity; if the plan counts, triggers or chains Actions, their piles
+  are the ones to contest.
 
 ### Draw and villages
 
@@ -540,7 +554,7 @@ get underrated. Write the build out turn by turn: the opening, when the
 deck first draws itself, how often it does after that, and what a built
 turn produces. Compare that with the reference speeds in "How fast decks
 are" and with the board's other plans. An engine that looks slow or awkward (expensive parts, a
-conditional village, no village at all) is not evidence either way.
+conditional village, non-terminal draw with no village) is not evidence either way.
 
 Things that weaken an engine, to weigh rather than to rule it out:
 
@@ -574,13 +588,15 @@ Things that weaken an engine, to weigh rather than to rule it out:
   payload, and add payload once it draws itself reliably.
 - Don't overbuild past the payload ceiling. But when unsure whether to
   green, one more building turn usually costs less than it seems.
-- **Contested piles**: when both players want the board's only source of a
-  bottleneck (the sole village, primary draw, or main VP scaler), start
-  contesting it early — waiting until the rest of your deck is built hands
-  the split away. Conversely, don't chase a single pile split past what
-  your deck's ratios can support: winning a split of terminal draw or extra
-  villages while starving on Actions, draw, or scaling payload stalls your
-  deck and concedes the board's other scarce piles.
+- **Contested piles**: a pile is a bottleneck when the plan needs several
+  copies and nothing else on the board does its job (often the sole
+  village, primary draw or main VP scaler; on a no-village board, the
+  non-terminal Actions). When both players want one, start contesting it
+  early — waiting until the rest of your deck is built hands the split
+  away. Conversely, don't chase a single pile split past what your deck's
+  ratios can support: winning a split of terminal draw or extra villages
+  while starving on Actions, draw, or scaling payload stalls your deck and
+  concedes the board's other scarce piles.
 
 ### Building for one huge turn
 

@@ -136,9 +136,9 @@ could change the decision.
   money. Change plan when you won't reach your payoff before the
   opponent's clock runs out, or when the opponent's choices reveal a
   stronger loop or reopen a better plan. If they are already contesting a
-  sole bottleneck pile (the only village, primary draw, or main VP scaler),
-  contest it now instead of waiting until the rest of your deck is built. A
-  new plan starts from the deck you have.
+  bottleneck pile (`context/strategy.md`, "Contested piles"), contest it
+  now instead of waiting until the rest of your deck is built. A new plan
+  starts from the deck you have.
 
 Later gain checks (step 6) start from this assessment, updated for any
 cards gained or removed since it. Don't repeat the check-in at each prompt.
@@ -173,21 +173,38 @@ Summarize the relevant points below, usually in two to four lines:
   payload usually wins. On an engine plan, until the deck draws itself, a
   draw card or village it can use beats Gold or a strong card that
   doesn't draw. A card that is strong in general can be wrong for
-  this deck, such as more draw with nothing to play it with.
+  this deck, such as more draw with nothing to play it with. Before adding
+  another copy of a card for its effect, judge it by whether recent copies
+  delivered that effect: if they stranded or you declined it, name what
+  changes for this copy.
 - **Candidates**: the card the plan names, and the best other card at each
   price you can pay.
 - **Pick**: the gain, and what it is for: the next shuffle, the finished
   deck, or a pile that decides the game. The plan gives direction, not a
   shopping list. Any card that gives the deck what it needs serves it,
   and a chance the plan didn't foresee can be worth taking: a price you
-  rarely hit, a pile about to run out, a sole bottleneck pile the opponent
-  is contesting (`context/strategy.md`, "How to build one"), a card the
+  rarely hit, a pile about to run out, a bottleneck pile the opponent is
+  contesting (`context/strategy.md`, "Contested piles"), a card the
   opponent's play made stronger. Equally, don't chase a single pile split
   past your deck's Action or payload balance. When the pick doesn't address
   what the deck needs, or isn't what the plan would take, say why in a
   line. What to avoid is a gain with no reason behind it, such as Silver by
   default, or a card that is good in general but does nothing for this
   deck. If no reason holds up, take what the plan says.
+- **Terminal check**: before buying or gaining a terminal for its play,
+  count one starting Action plus the spare Actions you can reliably get
+  before your terminals next shuffle, against the terminals you expect to
+  draw together (give terminals including this one, villages, deck size).
+  Without villages, keep to roughly one per 8–10 cards in ordinary
+  five-card hands, fewer once the deck draws, and one in all once it draws
+  itself (`context/strategy.md`, "Terminal slots and collision"). Once
+  those slots are full, Action support or a non-terminal gets the benefit
+  of the doubt. What overturns it: spare +Actions consistently left unused
+  after your terminals on recent turns, a terminal whose margin over the
+  ones you hold beats the best other gain (then stop adding the weaker
+  ones), or a late gain taken for immediate points rather than its play. A
+  terminal left unplayed in hand on recent turns is evidence the deck is
+  already over.
 
 Choosing what to trash or Exile gets the same check in short form: what
 leaves, and what the deck needs after. Which way the doubt goes depends
@@ -216,12 +233,6 @@ Also:
   each price you can pay, and work out the next hand for any candidate that
   changes it (gained to hand, a when-gain effect, a Night card). If the
   comparison shows the plan misread a card, say so and redo the plan.
-- Before buying or gaining a terminal, count the terminals in your deck
-  including this one. Without villages, keep to roughly one per 8–10
-  cards, fewer once the deck draws, and one in all once it draws itself
-  (`context/strategy.md`, "Terminal slots and collision"). Past that, a new
-  terminal collides often enough that Treasure or a non-terminal is
-  usually the better buy.
 - Before a scoring buy, check the endgame (`context/strategy.md`, "Greening
   and the endgame"). Before gaining a Victory card, weigh its VP against
   the later hands it will land in. A rough read is enough: how many

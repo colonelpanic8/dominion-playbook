@@ -79,6 +79,8 @@ used as defined in "Payload and deck control" in `context/strategy.md`.
    non-terminal (see "Draw and villages" in `context/strategy.md`)?
    What gives a spare Action: villages, including conditional ones,
    Actions that arrive at the start of the next turn, and Villagers?
+   If nothing gives a spare Action, say so: every plan plays one terminal
+   a turn. List the non-terminal Actions.
 3. **Thinning**: what takes cards out of your deck (trashing, Exile, mats,
    swapping a card for a better one), how fast is it, and does anything on
    the board blunt it (such as forcing trashed cards back into decks)?
@@ -193,7 +195,11 @@ If the sweep turns up a new loop, take it back through step 4.
   Every such plan has one terminal slot a turn. For each candidate, count
   its terminals against the budget ("Terminal slots and collision" in
   `context/strategy.md`), and spend the slots on the best terminals, not
-  on every good one.
+  on every good one. Give each plan the number of terminals it stops at.
+  If a plan wants to play or chain many Actions—or wants many Actions for
+  a count, a type or VP per gain while staying playable—name the
+  non-terminal piles they come from and the copies it needs before the
+  opponent takes them.
   If the board has an attack, compare at least X as a draw card, X as
   the attack, and two copies of the attack. Estimate for each: the
   opening, the turns it first hits $6 and $8, and how often it plays its
@@ -221,9 +227,9 @@ If the sweep turns up a new loop, take it back through step 4.
   of reasoning each. If a split leaves nothing worth buying at one price,
   say so.
 - **Buy priorities** for the first two or three shuffles (including when to
-  start contesting any sole bottleneck pile — only village, primary draw, or
-  main VP scaler — rather than waiting until the deck is built), and roughly
-  when to start greening.
+  start contesting any bottleneck pile — see "Contested piles" in
+  `context/strategy.md` — rather than waiting until the deck is built), and
+  roughly when to start greening.
 - **Ending**: which piles could empty, who benefits, and how the game ends.
 - **Challenge the pick**: take one more look at the rejected plan with the
   highest ceiling, with every fix the board offers. Most wrong calls come
@@ -271,7 +277,7 @@ the compelling reason, with the worked lines for both plans>
 **Open:** <split>: <cards> · <split>: <cards>
 **Buy priorities:** <first two or three shuffles, per branch where they
 differ, then when to green; without a village, the terminals the deck
-holds and when it stops adding them>
+holds, when it stops adding them, and the non-terminal piles to contest>
 **Ending:** <how it ends, which piles are at risk>
 **Branches/signals:** <where needed: preferred line · what you see · when
 to check · what you do then>
