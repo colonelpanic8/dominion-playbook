@@ -39,6 +39,21 @@ effect forces you to trash, name what the next hand can afford to lose. When
 fodder is scarce, spend a spare Buy on a cheap or free card if it can enter
 the next shuffle and protect something better. Otherwise leave it in the Supply.
 
+**Greening and Estates.** Being in the endgame does not make every Victory card
+a good gain: you still have to play the remaining turns without bricking your
+hands or tanking your ceiling. Default to passing (or taking a useful card such
+as Silver) over gaining an Estate into your deck — whether with a spare Buy,
+leftover $2–$3, or a cheap gainer — even when Provinces are low. Overturn that
+default only when the Estate stays out of your shuffle (e.g. Exiled directly,
+as with Way of the Worm, or Exiled from hand for free), when it ends the game
+or your worked scores show the opponent's best next turn wins without that
+point, or when your shuffle count (draw pile ÷ cards drawn per turn vs. turns
+left at recent Province or pile pace, assuming the longer game when unsure)
+shows it won't shuffle in and it doesn't feed a pile the opponent can empty.
+Don't pad a comfortable lead with Estates when winning means reaching the last
+Province or pile-out, and watch for compounding: "just one" Estate over several
+turns dumps a stack of dead cards into the next shuffle.
+
 **Pile endings.** Before emptying the second pile in a two-player game, check
 who gets the next opportunity to end it. For their quickest third pile, count
 the cards left, Buys or gains needed, cost after discounts, and points gained

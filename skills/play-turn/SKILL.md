@@ -236,9 +236,18 @@ Also:
 - Before a scoring buy, check the endgame (`context/strategy.md`, "Greening
   and the endgame"). Before gaining a Victory card, weigh its VP against
   the later hands it will land in, and how much slack the deck has to hit
-  its prices. A spare Buy with leftover $ isn't a free point: before the
-  endgame, a useful card or nothing usually beats an Estate or an early
-  Duchy. If your reason is that the card won't be drawn before the game
+  its prices. Being in the endgame doesn't make Estates free: default to
+  passing (or taking a useful cheap card such as Silver) over gaining an
+  Estate into your deck — whether from a spare Buy, leftover $, or a
+  cheap gainer — even when Provinces are low. Overturn that default only
+  when the Estate stays out of your shuffle (e.g. gained straight to
+  Exile, as with Way of the Worm, or Exiled from hand for free), when
+  your worked score or pile count shows that exact point wins or saves
+  the game, or when the shuffle count shows it won't be drawn before the
+  game ends (and doesn't feed a low pile the opponent can use to end).
+  Watch for compounding: taking "just one" Estate across consecutive
+  turns dumps several dead cards into the next shuffle and tanks later
+  turns. If your reason is that the card won't be drawn before the game
   ends, write the count: turns until your next shuffle (cards in your draw
   pile ÷ cards you draw a turn, with your draw played) against turns the
   game has left (Provinces left ÷ Provinces both players have actually
@@ -246,7 +255,7 @@ Also:
   further, so when unsure assume the longer game). If the game outlasts
   your next shuffle, the card will be drawn, and it isn't free. It also
   costs ceiling: a dead card takes a slot from the turns that would take
-  two Provinces. Once either player could end the game within a turn
+  two Provinces or close out the game. Once either player could end the game within a turn
   or two, work out the scores after each option and what the opponent
   would need on their next turn to win. Then apply:
   - if ending the game would win, the default buy or gain is the one that

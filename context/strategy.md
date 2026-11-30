@@ -837,19 +837,25 @@ how many shuffles are left and how much each hand needs every card.
   and an Estate are the same dead card for 6, 3 and 1 VP. So Duchies wait
   until the end is in sight, and Estates usually wait for the last turn or
   two.
-- **Spare $ and Buys aren't free points.** An Estate taken on an early
-  Province turn just because $2 and a Buy are left over is usually a
-  mistake. It lands in many later hands, and each is a little less likely
-  to hit its price. It also lowers the deck's ceiling: the best turns,
-  the ones that take two Provinces, need every slot to be $, draw or a
-  Buy, and a dead card fills one. A deck that draws most of itself has
-  the card in almost every hand. You can't count that cost exactly, but it always has
-  to be weighed. The Estate can be right when the deck has far more
-  reliability than it needs, or when the point builds a lead the opponent
-  can't match (they have no +Buy, say). Otherwise a useful cheap card, or
-  nothing, is usually better. Cheap VP is also fine when the game ends
-  within about a shuffle, the point decides a close score, the card count
-  is what scores, or the board takes away its cost.
+- **Being in the endgame doesn't make Estates free.** Taking an Estate
+  into your deck — with a spare Buy, leftover $2–$3, or a cheap gainer —
+  defaults to **no**, even once Provinces are going or only a few remain.
+  You still have to play the remaining turns: each Estate lands in later
+  hands, hurts reliability, and lowers your ceiling (a two-Province turn
+  or a closing $8 needs every slot to be $, draw, or a Buy, and a deck
+  that draws most of itself sees the dead card almost every turn). Taking
+  "just one" across consecutive turns compounds fast, dumping several dead
+  cards into the next shuffle and turning a winning or close game into
+  bricked hands. Don't take an Estate just to spend leftover $ or pad a
+  lead; a useful cheap card or nothing is usually better. Overturn the
+  default only when:
+  - **It stays out of your shuffle** (see "Some boards take away the
+    cost"), or card count itself scores;
+  - **It wins or decides a worked score**: it empties the last pile for
+    the win, or your worked scores show the opponent's best next turn wins
+    without that exact point; or
+  - **It won't shuffle in before the end**, verified by a count (below),
+    and taking it doesn't feed a low pile the opponent can use to end.
 - **More of the game is left than it feels.** The first Provinces make
   the end look close, but don't assume Provinces will go one per player
   per turn: decks miss, and every green card either player adds slows both
@@ -865,10 +871,12 @@ how many shuffles are left and how much each hand needs every card.
   your hands. Behind on points, it's worse: you need your deck at its best
   for the turns left, not a point now.
 - **Some boards take away the cost.** Ask of each card on the board
-  whether it keeps Victory cards out of your hands while they still score,
-  or makes them useful when drawn. For example, a way to Exile a card from
-  your hand every turn (Sanctuary) makes an Estate close to a free point.
-  VP that adds no card at all is the extreme case (below).
+  whether it keeps Victory cards out of your shuffle when gained, clears
+  them from your hands while they still score, or makes them useful when
+  drawn. Gaining an Estate straight to Exile (for example, via Way of the
+  Worm) keeps it out of your deck completely, and a free Exile from hand
+  each turn (such as Sanctuary) makes an Estate close to a free point. VP
+  that adds no card at all is the extreme case (below).
 - Start buying Victory cards when the remaining turns are few enough that
   the points beat the economy you give up. The faster your deck can still
   improve, the later you green:
