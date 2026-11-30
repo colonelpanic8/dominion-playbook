@@ -840,21 +840,30 @@ how many shuffles are left and how much each hand needs every card.
 - **Spare $ and Buys aren't free points.** An Estate taken on an early
   Province turn just because $2 and a Buy are left over is usually a
   mistake. It lands in many later hands, and each is a little less likely
-  to hit its price. You can't count that cost exactly, but it always has
+  to hit its price. It also lowers the deck's ceiling: the best turns,
+  the ones that take two Provinces, need every slot to be $, draw or a
+  Buy, and a dead card fills one. A deck that draws most of itself has
+  the card in almost every hand. You can't count that cost exactly, but it always has
   to be weighed. The Estate can be right when the deck has far more
   reliability than it needs, or when the point builds a lead the opponent
   can't match (they have no +Buy, say). Otherwise a useful cheap card, or
   nothing, is usually better. Cheap VP is also fine when the game ends
   within about a shuffle, the point decides a close score, the card count
   is what scores, or the board takes away its cost.
+- **More of the game is left than it feels.** The first Provinces make
+  the end look close, but Provinces rarely go one per player per turn:
+  decks miss, and every green card either player adds slows both further.
+  With 6 Provinces left and both players greening, expect four or more
+  turns each, not three. Estimate turns left from the Provinces both
+  players have actually taken over the last few turns, or the nearest
+  pile-out, and when unsure assume the longer game.
 - **"It won't be drawn before the end" needs a count.** A gained card
   waits for your next shuffle, then is in every shuffle after it. A big
   draw pile doesn't mean that's far off: a deck that draws 8 cards a turn
   gets through 22 in three turns. Compare turns until your next shuffle
-  with turns the game has left (Provinces left ÷ Provinces both players
-  take a turn, or the nearest pile-out). If the game lasts longer, the
-  card will land in your hands. Behind on points, it's worse: you need
-  your deck at its best for the turns left, not a point now.
+  with the turns left. If the game lasts longer, the card will land in
+  your hands. Behind on points, it's worse: you need your deck at its best
+  for the turns left, not a point now.
 - **Some boards take away the cost.** Ask of each card on the board
   whether it keeps Victory cards out of your hands while they still score,
   or makes them useful when drawn. For example, a way to Exile a card from

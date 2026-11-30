@@ -241,9 +241,12 @@ Also:
   Duchy. If your reason is that the card won't be drawn before the game
   ends, write the count: turns until your next shuffle (cards in your draw
   pile ÷ cards you draw a turn, with your draw played) against turns the
-  game has left (Provinces left ÷ Provinces both players take a turn, or
-  the nearest pile-out). If the game outlasts your next shuffle, the card
-  will be drawn, and it isn't free. Once either player could end the game within a turn
+  game has left (Provinces left ÷ Provinces both players have actually
+  taken per turn lately, or the nearest pile-out; greening slows that
+  further, so when unsure assume the longer game). If the game outlasts
+  your next shuffle, the card will be drawn, and it isn't free. It also
+  costs ceiling: a dead card takes a slot from the turns that would take
+  two Provinces. Once either player could end the game within a turn
   or two, work out the scores after each option and what the opponent
   would need on their next turn to win. Then apply:
   - the Penultimate Province Rule and its exceptions, to those numbers;
