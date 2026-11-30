@@ -249,6 +249,12 @@ Also:
   two Provinces. Once either player could end the game within a turn
   or two, work out the scores after each option and what the opponent
   would need on their next turn to win. Then apply:
+  - if ending the game would win, the default buy or gain is the one that
+    most raises your chance of ending it on your next turn or two
+    (`context/strategy.md`, "When ending the game would win"). Take an
+    Estate or Duchy instead only when your numbers show the opponent's best
+    next turn beats you without that point, not to widen a lead they
+    already can't overcome;
   - the Penultimate Province Rule and its exceptions, to those numbers;
   - the opponent's whole next turn: unused extra turns, stored Coffers,
     Villagers or Favors, cards on mats, the +Buys (including active

@@ -895,6 +895,18 @@ how many shuffles are left and how much each hand needs every card.
   - In a tied game with one Buy each, player two buying the second-to-last
     Province can force a win, since taking the last one only ties and ties
     go to fewer turns.
+- **When ending the game would win, play to end it.** Once you could win by
+  taking the last Province (or emptying the last pile), the default for
+  every buy and gain is whatever most raises your chance of doing that on
+  your next turn or two: money, draw, cards gained to hand, taking back a
+  bonus the opponent holds (an Artifact that gives an extra card). Each
+  turn the game goes on is another chance for the opponent, and each green
+  card you add makes the last Province harder to reach. An Estate or a
+  Duchy beats that only when the worked scores show the opponent's best
+  next turn wins without it. A point that only widens a lead they can't
+  overcome anyway is worth less than a better chance to end. With $5–7 and
+  no way to end, a Duchy is usually right; an Estate rarely is unless that
+  one point decides the score.
 - **Check the opponent's whole next turn**, not just the Province pile:
   unused extra turns (Seize the Day), stored Coffers, Villagers or Favors,
   cards on mats, how many +Buys and Golds they have left this shuffle,
