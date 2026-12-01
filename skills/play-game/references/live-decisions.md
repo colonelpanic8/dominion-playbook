@@ -55,7 +55,13 @@ cards themselves. Before gaining another non-drawing terminal or payload card,
 count your stop cards against your low-Duration-turn draw capacity (leaving
 margin for Victory cards you will soon add): if stop cards already fill or
 exceed that capacity, default to adding card-positive draw, cantrips, or points
-rather than another non-drawing engine card.
+rather than another non-drawing engine card. This includes taking a surplus village or action
+mainly to trigger a bonus payload gain (such as a Loot or Gold): once your deck
+already has spare Actions and stop cards exceed draw capacity, **default to
+card-positive draw** over another village-plus-payload — extra payload buried
+in a deck that cannot draw itself does less than draw that finds the payload
+you already own. Overturn that default only when the bonus card itself fixes
+your bottleneck (e.g., unique draw or gaining) or directly closes the game.
 
 **Their deck.** Revisit the plan after the opponent's opening, and whenever
 they start taking an uncontested Kingdom pile or open a new VP route. Say what
@@ -71,7 +77,11 @@ supply spare Actions) usually beats widening a lead on a pile you already
 have enough of. Push a split mainly for denial only when the pile is
 running low and who gets the last copies could decide which deck works; don't
 chase a terminal pile split past the permanent Actions (or ending clock) that
-can play it, or you end up holding the dead cards. Check too that a card's
+can play it, or you end up holding the dead cards. Never justify a buy as
+"denial" for an average card on top of a deep shared deck (such as the Loot
+deck): taking a middling card just flips a fresh one for the opponent; treat a
+visible top card as a denial target only when it is a clear outlier (e.g.,
+Endless Chalice) or the pile itself is nearly empty. Check too that a card's
 side effect doesn't destroy the fuel another engine piece requires (e.g.
 trashing Treasures that your draw card needs to discard).
 
@@ -96,12 +106,31 @@ trashing Treasures that your draw card needs to discard).
   the whiff you need from them to win and maximize your win rate conditional on
   that whiff. Never trade a line that wins if they stumble for a "safe" line
   that loses even when they whiff.
+- *Current bottleneck (don't anchor on earlier reads):* Before repeating a
+  prior buy pattern or taking piecemeal VP, re-derive the deck's single current
+  bottleneck (draw, recurring Actions, thinning, payload, or closing) from
+  current deck counts rather than carrying forward last turn's `read`. When a
+  newer analyst note or current deck count contradicts your prior line, give
+  the fresh read the benefit of the doubt unless concrete board math overturns
+  it.
 
 **Ending a phase.** Before passing, check unused Actions and Buys against the
 plan. Price one more play, including anything it must trash. If a recurring
 effect forces you to trash, name what the next hand can afford to lose. When
 fodder is scarce, spend a spare Buy on a cheap or free card if it can enter
 the next shuffle and protect something better. Otherwise leave it in the Supply.
+
+**Forfeiting Actions for small VP (e.g., Arena).** Default to **playing** any
+playable Action in hand — including spending banked Villagers you won't
+otherwise exhaust before the game ends — whenever it draws into a live deck,
+crosses a key buy threshold (e.g., reaching a missing draw card or Province),
+or trashes/passes a Curse, even when a finite VP token pool is shrinking.
+Overturn that default only when the Action is genuinely dead (nothing useful
+left in deck, or extra coin changes no buy) or a worked ending count shows
+those exact tokens decide a finish within 1–2 turns. Never dismiss trashing or
+passing a Curse back (e.g., with Shaman) as "temporary" against 2 permanent VP:
+forcing a Curse into the opponent's deck costs them a draw and a trashing play
+while removing a dead card from yours.
 
 **Greening.** Every Victory card — Province, Duchy, or Estate — is a dead card
 that taxes draw and lowers future ceilings. Default to holding off on early
