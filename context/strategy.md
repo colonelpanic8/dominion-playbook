@@ -109,21 +109,21 @@ opponent's attacks erode deck control, so it has to be maintained.
 ### Terminal slots and collision
 
 A *terminal* is an Action that gives no +Action. A turn starts with one
-Action, so without villages each turn has one **terminal slot**: room to
-play one terminal.
+Action, enough to play one terminal. Count a second **terminal slot** when
+you can show how the deck plays a second terminal card that turn.
 
-- **Collision**: draw two terminals together without a village and one of
+- **Collision**: draw two terminals together with only one slot and one of
   them is dead. Two terminal openers land in the same hand on turn 3 or 4
   about 30% of the time.
 - **Over-terminaled**: a deck holding more terminals than its turns have
   slots. Size the budget by the cards a turn sees, not by deck size: a
   turn that sees h of N cards finds about T×h/N of its T terminals, and
-  only one fits. With 5-card hands and no village, that is roughly one
+  only one fits. With 5-card hands and one slot, that is roughly one
   terminal per 8–10 cards. Draw tightens it: a turn that sees 8 cards has
   room for about one per 13–16, and a deck that draws itself has room for
   one terminal in all, however big it is. Past the budget, a new terminal
   collides often enough that Treasure or a non-terminal is usually the
-  better gain, whether bought or gained. A deck with no village plays at
+  better gain, whether bought or gained. A deck with one slot plays at
   most one terminal a turn, so in a four-turn pass it plays four at most;
   with five terminals, at least one goes unplayed that pass.
 - **Slots are a budget.** Every terminal you add competes for the same
@@ -144,8 +144,8 @@ play one terminal.
   (a type, a name, one more for a count, fodder) rather than what it does
   should be a non-terminal when price, points and pile consequences are
   comparable; late gains that score immediately on gain or by card count
-  can still justify a terminal that never gets played. On a board with no
-  village, non-terminal Actions are the Actions a deck can reliably play
+  can still justify a terminal that never gets played. With one terminal
+  slot, non-terminal Actions are the Actions a deck can reliably play
   in quantity; if the plan counts, triggers or chains Actions, their piles
   are the ones to contest.
 
@@ -163,18 +163,20 @@ Further reading: Adam Horton on
 - **Terminal draw** (Smithy: +3 Cards) grows your hand more per card but
   uses your Action, so playing more than one needs Actions from elsewhere
   (see "Terminal slots and collision").
-- **A village** is anything that lets you play more than one terminal in a
-  turn. That includes Throne Room and King's Court. Cards that at best
-  replace the Action they use, like Conspirator, Ruined Village or Vassal,
-  are not villages.
+- **How can this deck play more than one terminal?** Villages give spare
+  Actions. Sometimes a pair of cards does the job: spend your starting
+  Action on King's Court and play a +1 Action cantrip three times. You now
+  have three Actions to spend. If you triple a terminal instead, you get
+  its effect three times and have spent your starting Action. What you can
+  play next depends on the target.
 - **A village doesn't have to be an Action card that says +2 Actions.** A
   spare Action can arrive at the start of your next turn from a Duration or
   Night card, or come from Villagers. A Night card costs no Action to play,
   so one that leaves +1 Card and +1 Action for next turn (Ghost Town) nets
   the same as a Village, and it can't be drawn dead after your Actions run
   out. Its Action comes a turn late, so it doesn't rescue the hand it is
-  drawn in. Find villages by reading every card's whole text for Actions
-  and Villagers, not by its name or type line.
+  drawn in. An effect that plays a card for free can also make room for
+  a terminal. Check which cards it can play and when.
 - Many cards draw or act as villages only with support: an action-dense
   deck, a way to line cards up, a pile emptying, Favors, a specific trasher.
   Before relying on one, check that this board provides that support.
@@ -425,8 +427,7 @@ so look for one first.
   plan only on the minority of boards that lack draw, or where a junker
   or rush punishes slow decks and nothing answers it.
 - **Good-stuff deck**: no real draw, but a few good non-drawing
-  terminals (still one slot a turn without villages, so keep to the
-  budget in "Terminal slots and collision"), cantrips and Silver-like
+  terminals (within the budget in "Terminal slots and collision"), cantrips and Silver-like
   cards. Buy whatever helps your next
   turn most, add Silver and better Treasure, and skip terminal draw.
   Junking that the board's draw and trashing can't answer pushes toward
@@ -537,8 +538,8 @@ What an engine needs follows from payload and deck control, not from a
 fixed list of cards:
 
 - **Draw that reaches most of the deck** (see "Draw and villages").
-- **An Action for every terminal the built turn plays, and no more.**
-  Villages exist to give terminals slots. Payload that gives +Actions
+- **A way to play each terminal the built turn needs.** Villages supply
+  spare Actions, and some effects play an Action for free. Payload that gives +Actions
   (Festival) supplies its own. A deck whose draw and payload are all
   non-terminal needs no village at all: Laboratories for draw, Treasure for
   money and a non-terminal +Buy (a cantrip, a Treasure or an Event) are an

@@ -2,7 +2,9 @@
 
 **Opening.** Compare the two strongest openings for the actual split. Use the
 Supply, Victory piles and setup effects to judge whether an engine can outscore
-a money plan. Name what lets this deck play a second terminal on the same turn.
+a money plan. How could this deck play two different terminals on the same
+turn? Check villages, what a multiplier could target, and free plays. If the
+line needs a later buy or a split pile to rotate, say when it comes online.
 If nothing does, name the terminal you most want to play, how many copies the
 next shuffle supports, and build anything the plan needs many of from
 non-terminal Actions. Identify which draw, thinning or attack this opening can
@@ -20,8 +22,9 @@ is offered directly and Treasure order is immaterial, select the buy.
 
 **Terminals and repeat copies.** Before gaining a terminal (an Action with no
 +Action) for its play, count one starting Action plus the spare Actions you can
-reliably get before your terminals next shuffle; with no village, five-card
-hands hold about one per ten cards, fewer once the deck draws. If the terminals
+reliably get before your terminals next shuffle. Include terminals you can
+play for free. With just one slot, five-card hands support about one terminal
+per ten cards, fewer once the deck draws. If the terminals
 you expect to draw together already fill those slots, gain Action support, a
 non-terminal, a Treasure or points unless its margin over the terminals you
 hold beats the best other gain. Draw and deck ordering find more terminals, not

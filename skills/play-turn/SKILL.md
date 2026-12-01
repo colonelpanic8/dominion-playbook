@@ -206,10 +206,10 @@ Summarize the relevant points below, usually in two to four lines:
   is good in general but does nothing for this deck. If no reason holds up,
   take what the plan says.
 - **Terminal check**: before buying or gaining a terminal for its play,
-  count one starting Action plus the spare Actions you can reliably get
-  before your terminals next shuffle, against the terminals you expect to
-  draw together (give terminals including this one, villages, deck size).
-  Without villages, keep to roughly one per 8–10 cards in ordinary
+  compare the terminals you expect to draw together next shuffle with the
+  ones you can actually play. Count your starting Action, spare Actions
+  from cards you can line up, and any terminals you can play for free.
+  With only one slot, keep to roughly one per 8–10 cards in ordinary
   five-card hands, fewer once the deck draws, and one in all once it draws
   itself (`context/strategy.md`, "Terminal slots and collision"). Once
   those slots are full, Action support or a non-terminal gets the benefit

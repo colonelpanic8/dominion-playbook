@@ -77,10 +77,11 @@ used as defined in "Payload and deck control" in `context/strategy.md`.
    does the game most likely end?
 2. **Draw and Actions**: what increases hand size, and is it terminal or
    non-terminal (see "Draw and villages" in `context/strategy.md`)?
-   What gives a spare Action: villages, including conditional ones,
-   Actions that arrive at the start of the next turn, and Villagers?
-   If nothing gives a spare Action, say so: every plan plays one terminal
-   a turn. List the non-terminal Actions.
+   How could you play two different terminals in the same turn? Villages
+   are the usual way. Try the board's other effects together, including
+   replays and cards played for free. Work through the sequence and say
+   when you could assemble it. If one terminal is the limit, list the
+   non-terminal Actions.
 3. **Thinning**: what takes cards out of your deck (trashing, Exile, mats,
    swapping a card for a better one), how fast is it, and does anything on
    the board blunt it (such as forcing trashed cards back into decks)?
@@ -185,7 +186,7 @@ If the sweep turns up a new loop, take it back through step 4.
   number of copies of any scarce card, and whether the opponent wants them
   too), and its main weakness. Write every candidate down, even in a short
   write-up. A recommendation with no rivals beside it skipped this step.
-- **No village**: when step 3 found no way to play two terminals in a turn,
+- **One terminal per turn**: when step 3 found no way to play two distinct terminals,
   first check for non-terminal draw: with it, an engine of non-terminal
   draw and payload needs no village. Without it, the realistic plans are
   mostly money decks and the choice of X matters
@@ -278,7 +279,7 @@ the compelling reason, with the worked lines for both plans>
 **Against their best plan:** <the matchup for the pick and the runner-up>
 **Open:** <split>: <cards> · <split>: <cards>
 **Buy priorities:** <first two or three shuffles, per branch where they
-differ, then when to green; without a village, the terminals the deck
+differ, then when to green; with only one terminal slot, the terminals the deck
 holds, when it stops adding them, and the non-terminal piles to contest>
 **Ending:** <how it ends, which piles are at risk>
 **Branches/signals:** <where needed: preferred line · what you see · when
