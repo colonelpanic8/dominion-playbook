@@ -228,6 +228,16 @@ Summarize the relevant points below, usually in two to four lines:
   (not another copy of a terminal you already own multiples of), or a late
   gain taken for immediate points rather than its play. A terminal left
   unplayed in hand on recent turns is evidence the deck is already over.
+- **Stop-card check**: before adding another non-drawing terminal or payload
+  card, count your stop cards (terminals, Treasures, unplayed Durations,
+  Victory cards) against `5 + net +Cards` from the card-positive draw you
+  reliably play on a turn (`context/strategy.md`, "Draw and villages"). When
+  your draw is a Duration (such as Rope or Wharf), copies stay in play across
+  turns and fire only on alternating turns while unplayed copies sit in the
+  deck as stop cards themselves. If stop cards already fill or exceed your
+  low-Duration-turn draw capacity (leaving margin for Victory cards), default
+  to card-positive draw, cantrips, or points instead of another non-drawing
+  engine card.
 
 Choosing what to trash or Exile gets the same check in short form: what
 leaves, and what the deck needs after. Which way the doubt goes depends
@@ -242,6 +252,12 @@ on the deck:
   with $1–2 spare, when the same turn replaces it, or when the game ends
   before it would be played again. A bonus for trashing it (VP, Villagers,
   a gain) is weighed against the $ it would make on each turn left.
+- **In the scoring phase with an optional remodeler** (such as Butcher or
+  Remodel), don't default to declining: check whether a card in hand is
+  redundant (past your Action or stop-card budget), already stranded with no
+  Actions left this turn, an outlived early card, or surplus payload, and
+  convert it into a Province, Duchy, or higher-impact card to both discount
+  scoring and shed a stop card.
 - **A mandatory trash is part of the cost of the play that forces it.**
   Count it before playing that card. Choose the order and target that
   take least from the total, and skip the play if the turn doesn't need

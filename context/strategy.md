@@ -201,6 +201,16 @@ Further reading: Adam Horton on
   Actions. If something can put the same key card (the only village, the
   trasher, the payoff) in your hand every turn, a deck that looks
   inconsistent may be reliable.
+- **Count stop cards against draw capacity.** Cantrips (`+1 Card +1 Action`)
+  replace themselves; every non-drawing card in your deck (terminals,
+  Treasures, unplayed Durations, Victory cards) consumes one stop-card slot.
+  A turn's stop-card capacity is `5 + net +Cards` from card-positive draw you
+  actually play that turn. Duration draw (such as Rope or Wharf) stays in play
+  across turns, so copies you own fire only on alternating turns while unplayed
+  copies sit in the deck as stop cards themselves. Having enough villages to
+  play more terminals does not mean your deck can *draw* them: check stop cards
+  against your low-Duration-turn capacity (leaving margin for Victory cards)
+  before adding more non-drawing payload or terminals.
 
 Even without cards that increase hand size, a chain of cantrips can cycle
 through most of a deck once strong thinning has cut it down to a dozen
@@ -377,6 +387,12 @@ leaves it.
   last turn or two, when the remaining deck still clears the price reliably
   afterwards, or when the same turn replaces the card. Check too that the
   rest of the game will use what the trash pays for.
+- **Remodeling redundant cards in the scoring phase** is the opposite case:
+  with an optional trash-for-gain card (such as Butcher or Remodel), don't
+  default to declining once scoring begins. Converting an excess terminal past
+  your Action or stop-card budget, a card already stranded with no Actions left
+  this turn, an outlived early card, or surplus payload into a Province or
+  Duchy both discounts the gain and removes a stop card from future shuffles.
 
 ### Gold, Treasure gainers and Coffers
 
@@ -879,7 +895,10 @@ how many shuffles are left and how much each hand needs every card.
   while your draw barely covers the deck you already have. In a fragile
   engine, an early Victory card stalls several hands. Overturn this default
   when a worked ending clock shows you close the game before the drag costs
-  you.
+  you. Conversely, once scoring has started—or the opponent can already
+  threaten multi-Province turns (for example, via remodel-to-Province or
+  banked Coffers)—stop widening setup or payload past the shuffles left to
+  pay back, and shift to scoring, draw reliability, or VP-clearing.
 - **The fewer VP a card gives, the later it pays.** A Province, a Duchy
   and an Estate are the same dead card for 6, 3 and 1 VP. So Duchies wait
   until the end is in sight, and Estates usually wait for the last turn or

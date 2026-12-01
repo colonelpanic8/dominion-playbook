@@ -18,7 +18,11 @@ banked, spend under a minute. With about a minute left, use at most ten seconds.
 At LOW TIME, make a legal move immediately. Use the card text and any ratings
 already supplied. Revisit close calls on later turns as the clock permits.
 Plan a sequence once, then play its routine steps promptly. If the desired buy
-is offered directly and Treasure order is immaterial, select the buy.
+is offered directly and Treasure order is immaterial, select the buy. On long
+engine turns (many cantrips, sifters, or optional prompts), each prompt past
+free time drains the bank—keep start-of-turn planning brief so you don't run
+out mid-turn. Even under clock pressure, play free cantrips and sifters before
+terminals rather than spending remaining Actions on terminals and stranding draw.
 
 **Terminals and repeat copies.** Before gaining a terminal (an Action with no
 +Action) for its play, compare the terminals you expect to draw together with
@@ -40,6 +44,18 @@ another copy of a terminal you already own multiples of). Draw and deck
 ordering find more terminals, not the Actions to play them. Before adding
 another copy of any card for its effect, check whether recent copies delivered
 it; if they stranded or you declined it, name what changes for this copy.
+
+**Stop cards and draw capacity.** Cantrips (`+1 Card +1 Action`) replace
+themselves; every non-drawing card in your deck (terminals, Treasures, unplayed
+Durations, Victory cards) consumes one stop-card slot. Your draw capacity on a
+turn is `5 + net +Cards` from card-positive draw you actually play that turn.
+Duration draw (such as Rope or Wharf) stays in play across turns, so copies you
+own fire only on alternating turns while unplayed copies sit in the deck as stop
+cards themselves. Before gaining another non-drawing terminal or payload card,
+count your stop cards against your low-Duration-turn draw capacity (leaving
+margin for Victory cards you will soon add): if stop cards already fill or
+exceed that capacity, default to adding card-positive draw, cantrips, or points
+rather than another non-drawing engine card.
 
 **Their deck.** Revisit the plan after the opponent's opening, and whenever
 they start taking an uncontested Kingdom pile or open a new VP route. Say what
@@ -92,10 +108,21 @@ that taxes draw and lowers future ceilings. Default to holding off on early
 Provinces and Duchies while you can still gain a contested engine piece your
 deck wants (or passing would concede a decisive split), or while your deck
 lacks draw surplus to absorb dead cards, unless a worked ending clock shows
-you close the game before the drag costs you. Taking a Duchy while behind
+you close the game before the drag costs you. Once scoring has started—or the
+opponent can already threaten multi-Province turns—stop widening payload or
+setup past the shuffles left to pay back, and default to scoring, draw
+reliability, or VP-clearing instead. Taking a Duchy while behind
 in engine or gains both clogs your deck and lowers Duchy toward an opponent's
 three-pile finish; prefer deck control or Victory-clearing cards unless the
 points decide an imminent ending.
+
+**Endgame remodeling.** When you play an optional trash-for-gain card (such as
+Butcher or Remodel) during the scoring phase, don't default to declining: check
+whether any card in hand is already redundant—an extra terminal past your Action
+or stop-card budget, a card already stranded with no Actions left to play it
+this turn, an outlived early card, or surplus payload—and convert it into a
+Province, Duchy, or higher-impact card. Remodeling an excess card both
+discounts scoring and removes a stop card from future shuffles.
 
 For Estates specifically, default to passing (or taking a useful card such as
 Silver) over gaining an Estate into your deck — whether with a spare Buy,
