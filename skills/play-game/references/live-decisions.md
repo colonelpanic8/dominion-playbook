@@ -36,16 +36,13 @@ declined it, name what changes for this copy.
 they start taking an uncontested Kingdom pile or open a new VP route. Say what
 it is building and whether you need the pile or the route.
 
-**Bottleneck splits and timing.** When a pile is a contested bottleneck (sole
-draw, village, multiplier, or main gainer both seats want), taking from it gets
-the benefit of the doubt over uncontested payload, passive `+Buy` Projects you
-won't spend for several turns, and your first Provinces or Duchies: skipping a
-live split swings it by two copies while leaving uncontested piles for later.
-Defer a live bottleneck split only when your deck can't yet support another
-copy (Action, draw, or fuel shortage) or a worked clock shows you end the game
-before their engine takes over. Check too that a card's side effect doesn't
-destroy the fuel another engine piece requires (e.g. trashing Treasures that
-your draw card needs to discard).
+**Contested piles.** Compare what one more copy does for your next shuffle
+with what the best other gain does. With villages already supplying spare
+Actions, a rare chance to buy draw can be worth more than widening the
+village lead. Give the split more weight when copies may be gone by your
+next chance and who gets them could decide which deck works. Check too that
+a card's side effect doesn't destroy the fuel another engine piece requires
+(e.g. trashing Treasures that your draw card needs to discard).
 
 **Standing and reality checks.**
 - *No scoreboard illusion:* Adjust VP for already-queued output first (active
@@ -77,7 +74,7 @@ the next shuffle and protect something better. Otherwise leave it in the Supply.
 
 **Greening.** Every Victory card — Province, Duchy, or Estate — is a dead card
 that taxes draw and lowers future ceilings. Default to holding off on early
-Provinces and Duchies while a contested bottleneck split is still live or while
+Provinces and Duchies while passing would concede a decisive split or while
 your deck lacks draw surplus to absorb dead cards, unless a worked ending clock
 shows you close the game before the drag costs you. Taking a Duchy while behind
 in engine or gains both clogs your deck and lowers Duchy toward an opponent's

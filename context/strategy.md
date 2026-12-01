@@ -597,17 +597,12 @@ Things that weaken an engine, to weigh rather than to rule it out:
 - **Contested piles**: a pile is a bottleneck when the plan needs several
   copies and nothing else on the board does its job (often the sole
   village, primary draw, key multiplier or main VP scaler; on a no-village
-  board, the non-terminal Actions). Bottleneck splits are zero-sum: skipping
-  one to take uncontested payload, an early Victory card, or a passive `+Buy`
-  Project turns before your deck can spend it swings the split by two copies
-  while the uncontested piles remain available later. When both players want
-  a bottleneck pile, contesting it gets the benefit of the doubt — start
-  early instead of waiting until the rest of your deck is built, and defer it
-  only when your deck's ratios cannot support another copy yet or a worked
-  clock shows you end the game first. Conversely, don't chase a single pile
-  split past what your deck's ratios can support: winning a split of terminal
-  draw or extra villages while starving on Actions, draw, or scaling payload
-  stalls your deck and concedes the board's other scarce piles. Also check
+  board, the non-terminal Actions). Compare the next copy with the best
+  other gain. What does each let your deck do next shuffle? How soon can
+  you buy each again? A split matters most when the pile is running low
+  and the last copies could decide whether either deck can carry out its
+  plan. A copy can be worth taking for denial alone if it leaves the
+  opponent short of something they have no way to replace. Also check
   whether a secondary piece's side effect fights your engine's fuel (such as
   trashing Treasures when your draw requires discarding a Treasure).
 
@@ -854,15 +849,10 @@ it is a dead card in every hand it lands in for the rest of the game. Its
 real cost is the hands it spoils before the game ends, which depends on
 how many shuffles are left and how much each hand needs every card.
 
-- **Don't green through a live bottleneck split or past your draw surplus.**
-  Provinces and Duchies are dead cards too, not only Estates. Default to
-  holding off on your first Provinces and Duchies while a contested
-  bottleneck pile (sole draw, village, multiplier, or main gainer) is still
-  being split and you can buy or gain from it instead: taking green instead
-  of a contested engine piece swings the split by two copies while clogging
-  your deck. Even after splits settle, check your draw surplus before adding
-  green: a fragile engine that barely draws itself turns one early Province
-  or Duchy into repeated bricked hands. Overturn this default only when a
+- **Weigh early points against further building.** Usually defer the first
+  Province or Duchy if passing on a scarce engine piece would concede a
+  decisive split, or if your draw barely covers the deck you already have.
+  In a fragile engine, an early Victory card can stall several hands. Overturn this default only when a
   worked ending clock shows you close the game before the drag costs you.
 - **The fewer VP a card gives, the later it pays.** A Province, a Duchy
   and an Estate are the same dead card for 6, 3 and 1 VP. So Duchies wait

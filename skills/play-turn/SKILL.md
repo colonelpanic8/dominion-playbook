@@ -143,10 +143,9 @@ could change the decision.
   a stalled turn: it calls for more draw or Actions, not a switch to
   money. Change plan when you won't reach your payoff before the
   opponent's clock runs out, or when the opponent's choices reveal a
-  stronger loop or reopen a better plan. If they are already contesting a
-  bottleneck pile (`context/strategy.md`, "Contested piles"), contest it
-  now instead of waiting until the rest of your deck is built. A new plan
-  starts from the deck you have.
+  stronger loop or reopen a better plan. If they are buying from a pile
+  you both need, consider whether you can get enough copies later.
+  A new plan starts from the deck you have.
 
 Later gain checks (step 6) start from this assessment, updated for any
 cards gained or removed since it. Don't repeat the check-in at each prompt.
@@ -193,15 +192,12 @@ Summarize the relevant points below, usually in two to four lines:
   and a chance the plan didn't foresee can be worth taking: a price you
   rarely hit, a pile about to run out, a bottleneck pile the opponent is
   contesting (`context/strategy.md`, "Contested piles"), a card the
-  opponent's play made stronger. When a bottleneck pile (sole draw,
-  village, multiplier, or main gainer) is still being contested, taking
-  from it gets the benefit of the doubt over uncontested payload, passive
-  `+Buy` Projects you won't use for several turns, and early Provinces or
-  Duchies — skipping it swings the split by two copies. Equally, don't
-  chase a single pile split past your deck's Action, draw, or fuel balance,
-  and check that a secondary card's side effect doesn't destroy the fuel
-  your engine needs. When the pick doesn't address what the deck needs, or
-  isn't what the plan would take, say why in a line. What to avoid is a
+  opponent's play made stronger. Weigh what another copy does for each
+  deck against what your best other gain does next shuffle. A buy mainly
+  for denial makes sense when passing would leave the opponent with a
+  decisive advantage. Check that a secondary card's side effect doesn't
+  destroy the fuel your engine needs. When the pick doesn't address what
+  the deck needs, or departs from the plan, say why in a line. What to avoid is a
   gain with no reason behind it, such as Silver by default, or a card that
   is good in general but does nothing for this deck. If no reason holds up,
   take what the plan says.
@@ -250,8 +246,8 @@ Also:
 - Before a scoring buy, check the endgame (`context/strategy.md`, "Greening
   and the endgame"). Every Victory card — Province, Duchy, or Estate — is
   a dead card that taxes draw and lowers future ceilings: default to
-  holding off on early Provinces and Duchies while a contested bottleneck
-  engine pile is still live or while your deck has no draw surplus to
+  holding off on early Provinces and Duchies while passing would concede a decisive
+  split or while your deck has no draw surplus to
   absorb dead cards, unless a worked clock shows you close the game first.
   When trailing in engine or gains, avoid Duchies that both clog your deck
   and feed the Duchy pile toward an opponent's three-pile finish. Before
