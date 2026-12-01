@@ -2,16 +2,24 @@
 
 **Opening.** Compare the two strongest openings for the actual split. Use the
 Supply, Victory piles and setup effects to judge whether an engine can outscore
-a money plan. How could this deck play two different terminals on the same
-turn? Check villages, what a multiplier could target, and free plays. If the
-line needs a later buy or a split pile to rotate, say when it comes online.
-If nothing does, name the terminal you most want to play, how many copies the
-next shuffle supports, and build anything the plan needs many of from
-non-terminal Actions. Identify which draw, thinning or attack this opening can
-use and what each opening does on the first reshuffle, including any terminal
-collisions. When buying a card with an on-gain effect, count what remains in
-hand after paying. Use known hand counts when supplied. If the next hand is
-uncertain, give the condition that changes the buy.
+a money plan. How can this deck play two different terminals on the same turn?
+Check `+2 Actions`/Villagers, **Action multipliers played on a `+1 Action`
+card** (playing a cantrip or non-terminal twice or three times yields `+2` or
+`+3` Actions, making the multiplier an effective village—e.g. King's Court on a
+cantrip—and a high-priority bottleneck once thin enough to pair them), and free
+plays. If that Action engine needs thinning, a later buy, or a split pile to
+rotate, say when it comes online and what early thinning or non-terminals set
+it up. Only if none of those exist, treat the board as single-terminal: name
+the terminal you most want to play, how many copies the next shuffle supports,
+and build multiples from non-terminal Actions. Whenever real thinning exists
+(especially multi-card trashing), treat it as a default priority unless the
+board gives a specific reason to skip it—it both accelerates draw and makes
+combo-reliant pieces (such as a multiplier plus its `+1 Action` target) collide
+reliably. Identify which draw, thinning or attack this opening uses and what
+each opening does on the first reshuffle, including any terminal collisions.
+When buying a card with an on-gain effect, count what remains in hand after
+paying. Use known hand counts when supplied. If the next hand is uncertain,
+give the condition that changes the buy.
 
 **Clock.** Keep the first plan within the opening budget. With several minutes
 banked, spend under a minute. With about a minute left, use at most ten seconds.
@@ -27,8 +35,8 @@ terminals rather than spending remaining Actions on terminals and stranding draw
 **Terminals and repeat copies.** Before gaining a terminal (an Action with no
 +Action) for its play, compare the terminals you expect to draw together with
 your **recurring Actions per turn** (starting Action plus spare Actions from
-villages, Durations, played/triggered Villager sources, and free plays you can
-reliably line up) — keep banked one-shot on-gain Villagers separate, and count
+villages, multipliers paired with `+1 Action` cards, Durations,
+played/triggered Villager sources, and free plays you can reliably line up) — keep banked one-shot on-gain Villagers separate, and count
 every terminal with an on-gain bonus as a permanent terminal. With just one
 slot, five-card hands support about one terminal per ten cards, fewer once the
 deck draws. Once your terminals already fill or exceed your recurring Actions,

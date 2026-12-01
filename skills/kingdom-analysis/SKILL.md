@@ -78,10 +78,12 @@ used as defined in "Payload and deck control" in `context/strategy.md`.
 2. **Draw and Actions**: what increases hand size, and is it terminal or
    non-terminal (see "Draw and villages" in `context/strategy.md`)?
    How could you play two different terminals in the same turn? Villages
-   are the usual way. Try the board's other effects together, including
-   replays and cards played for free. Work through the sequence and say
-   when you could assemble it. If one terminal is the limit, list the
-   non-terminal Actions.
+   are the usual way, and an Action multiplier played on any `+1 Action`
+   card yields `+2` or `+3` Actions (making the multiplier an effective
+   village once thin enough to pair them, e.g. King's Court on a cantrip).
+   Try the board's other effects together, including replays and cards
+   played for free. Work through the sequence and say when you could
+   assemble it. If one terminal is the limit, list the non-terminal Actions.
 3. **Thinning**: what takes cards out of your deck (trashing, Exile, mats,
    swapping a card for a better one), how fast is it, and does anything on
    the board blunt it (such as forcing trashed cards back into decks)?
