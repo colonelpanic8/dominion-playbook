@@ -52,10 +52,11 @@ for n, scale in enumerate(s for s in order if s in groups):
         print(f"  {r['name']:<{width}}  {r['rating']:+5.1f}  #{r['rank']}")
 print("\nAverages over all kingdoms, mostly 2-player: a prior, not a verdict. Cards")
 print("within about a point are tied; landscapes have their own scale. A high rating")
-print("never justifies over-buying past your deck's ratios or forcing a card onto a")
-print("board that breaks it, and a low rating never rules out a card that unlocks a")
-print("loop or fixes a bottleneck here. Where one differs a lot from your view, ask")
-print("what usually makes the card strong or weak and what on this board changes that.")
+print("often reflects early copies — never over-buy past your deck's steady-state")
+print("Action/draw ratios or force a card onto a board that breaks it. Conversely, a")
+print("low global rating never rules out a card that unlocks a loop or fills a missing")
+print("role (such as the board's sole village). Where one differs a lot from your view,")
+print("ask what usually makes the card strong or weak and what on this board changes that.")
 if missing:
     print()
 for query in missing:

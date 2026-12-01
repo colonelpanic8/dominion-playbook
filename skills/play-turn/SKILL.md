@@ -206,19 +206,28 @@ Summarize the relevant points below, usually in two to four lines:
   default, or a card that is good in general but does nothing for this
   deck. If no reason holds up, take what the plan says.
 - **Terminal check**: before buying or gaining a terminal for its play,
-  compare the terminals you expect to draw together next shuffle with the
-  ones you can actually play. Count your starting Action, spare Actions
-  from cards you can line up, and any terminals you can play for free.
-  With only one slot, keep to roughly one per 8–10 cards in ordinary
-  five-card hands, fewer once the deck draws, and one in all once it draws
-  itself (`context/strategy.md`, "Terminal slots and collision"). Once
-  those slots are full, Action support or a non-terminal gets the benefit
-  of the doubt. What overturns it: spare +Actions consistently left unused
-  after your terminals on recent turns, a terminal whose margin over the
-  ones you hold beats the best other gain (then stop adding the weaker
-  ones), or a late gain taken for immediate points rather than its play. A
-  terminal left unplayed in hand on recent turns is evidence the deck is
-  already over.
+  compare the terminals you expect to draw together with your **recurring
+  Actions per turn** (your starting Action, spare Actions from cards you
+  can line up, played/triggered Villager sources, and free plays) — keep
+  banked one-shot on-gain Villagers separate, and remember that a terminal
+  with an on-gain bonus still adds +1 permanent terminal to every future
+  shuffle. With only one slot, keep to roughly one per 8–10 cards in
+  ordinary five-card hands, fewer once the deck draws, and one in all once
+  it draws itself (`context/strategy.md`, "Terminal slots and collision").
+  Once the terminals you expect to draw already fill or exceed your
+  recurring Actions, **default to permanent Action support, a non-terminal,
+  a Treasure, or passing (even with a spare Buy or leftover $2–$3)** rather
+  than adding another terminal — never buy another terminal for its
+  one-shot tokens to "refill" a depleting bank or "bridge" until villages
+  arrive, because each copy permanently widens the deficit. What overturns
+  that default: spare recurring +Actions consistently left unused after
+  your terminals on recent turns, a worked count showing the game ends
+  before the token bank runs dry (`bank ÷ tokens spent per turn`), a
+  concrete plan to remove the card from your deck before the bank runs out,
+  a terminal whose margin over the ones you hold beats the best other gain
+  (not another copy of a terminal you already own multiples of), or a late
+  gain taken for immediate points rather than its play. A terminal left
+  unplayed in hand on recent turns is evidence the deck is already over.
 
 Choosing what to trash or Exile gets the same check in short form: what
 leaves, and what the deck needs after. Which way the doubt goes depends

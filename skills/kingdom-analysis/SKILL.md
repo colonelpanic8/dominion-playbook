@@ -125,7 +125,11 @@ board is whether a deck here can draw itself, how soon, and how often.
 - **Resource loop**: when pieces feed each other (a card that gains what a
   trasher eats, Villagers that pay for terminal draw, tokens spent and
   earned each turn), write the loop with its rates: what each turn adds
-  and spends. The engine works only while the loop balances, so the
+  and spends. Distinguish a **renewable** loop (earned when played or
+  triggered) from a **depleting** bank (one-shot on-gain tokens from a
+  finite pile): once the pile empties, the deck must run on recurring
+  Actions alone unless it removes the extra terminals or ends the game
+  first. The engine works only while the steady-state loop balances, so the
   ratio of the pieces matters as much as their count, and the scarce side
   of the loop is what to buy next.
 - **Ceiling**: the $ and Buys of a built turn, and how many Provinces (or
@@ -171,7 +175,10 @@ Step 4 finds what you were looking for. This pass finds what you weren't.
 - Look the board's cards up with `data/card-ratings.py`. Where your view
   and the rating differ by a lot, in either direction, take a second look
   and give the board-specific reason. A rating is never a reason to skip a card or
-  to buy one. First-edition ratings carry little weight.
+  to buy one: a high rating often reflects early copies rather than
+  stacking past your deck's steady-state Action ratio, and a low global
+  rating never replaces the need for recurring +Actions when a card is the
+  only village on the board. First-edition ratings carry little weight.
 
 If the sweep turns up a new loop, take it back through step 4.
 

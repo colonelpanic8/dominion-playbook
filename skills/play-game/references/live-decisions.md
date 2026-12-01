@@ -21,16 +21,25 @@ Plan a sequence once, then play its routine steps promptly. If the desired buy
 is offered directly and Treasure order is immaterial, select the buy.
 
 **Terminals and repeat copies.** Before gaining a terminal (an Action with no
-+Action) for its play, count one starting Action plus the spare Actions you can
-reliably get before your terminals next shuffle. Include terminals you can
-play for free. With just one slot, five-card hands support about one terminal
-per ten cards, fewer once the deck draws. If the terminals
-you expect to draw together already fill those slots, gain Action support, a
-non-terminal, a Treasure or points unless its margin over the terminals you
-hold beats the best other gain. Draw and deck ordering find more terminals, not
-the Actions to play them. Before adding another copy of any card for its
-effect, check whether recent copies delivered it; if they stranded or you
-declined it, name what changes for this copy.
++Action) for its play, compare the terminals you expect to draw together with
+your **recurring Actions per turn** (starting Action plus spare Actions from
+villages, Durations, played/triggered Villager sources, and free plays you can
+reliably line up) — keep banked one-shot on-gain Villagers separate, and count
+every terminal with an on-gain bonus as a permanent terminal. With just one
+slot, five-card hands support about one terminal per ten cards, fewer once the
+deck draws. Once your terminals already fill or exceed your recurring Actions,
+**default to permanent Action support, a non-terminal, a Treasure, or passing
+(even with a spare Buy or leftover $2–$3)**: never buy another terminal for its
+one-shot tokens to "refill" a depleting bank or "bridge" until villages arrive,
+because each copy widens the steady-state deficit once the pile empties.
+Overturn that default only when recurring +Actions went unused on recent turns,
+a worked count shows the game ends before the bank hits zero (`bank ÷ tokens
+spent per turn`), you have a concrete way to remove the card before the bank
+runs dry, or the new terminal is a strict upgrade over the ones you hold (not
+another copy of a terminal you already own multiples of). Draw and deck
+ordering find more terminals, not the Actions to play them. Before adding
+another copy of any card for its effect, check whether recent copies delivered
+it; if they stranded or you declined it, name what changes for this copy.
 
 **Their deck.** Revisit the plan after the opponent's opening, and whenever
 they start taking an uncontested Kingdom pile or open a new VP route. Say what
@@ -44,10 +53,11 @@ passive `+Buy` Projects you won't spend soon, or early green, while a
 missing core piece (e.g., a rare chance at draw when villages already
 supply spare Actions) usually beats widening a lead on a pile you already
 have enough of. Push a split mainly for denial only when the pile is
-running low and who gets the last copies could decide which deck works.
-Check too that a card's side effect doesn't destroy the fuel another engine
-piece requires (e.g. trashing Treasures that your draw card needs to
-discard).
+running low and who gets the last copies could decide which deck works; don't
+chase a terminal pile split past the permanent Actions (or ending clock) that
+can play it, or you end up holding the dead cards. Check too that a card's
+side effect doesn't destroy the fuel another engine piece requires (e.g.
+trashing Treasures that your draw card needs to discard).
 
 **Standing and reality checks.**
 - *No scoreboard illusion:* Adjust VP for already-queued output first (active

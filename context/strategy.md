@@ -177,6 +177,18 @@ Further reading: Adam Horton on
   out. Its Action comes a turn late, so it doesn't rescue the hand it is
   drawn in. An effect that plays a card for free can also make room for
   a terminal. Check which cards it can play and when.
+- **Separate recurring Actions from depleting token banks.** Villagers earned
+  when a card is *played* or *triggered* are recurring Action income as long
+  as the trigger keeps firing. One-shot tokens earned only *when a card is
+  gained* are a finite loan: once the pile empties or you stop gaining it,
+  income drops to zero, while the gained card stays in every future shuffle.
+  When that card is itself a terminal, buying more copies to patch a
+  shortfall takes a temporary loan that permanently widens the steady-state
+  Action deficit. Once your terminals already exceed your recurring Actions
+  per turn, fix the deficit with permanent +Actions (or stop adding
+  terminals, even with a spare Buy or leftover $) rather than topping up a
+  depleting bank — unless you can remove the extra terminals or end the game
+  before the bank runs dry.
 - Many cards draw or act as villages only with support: an action-dense
   deck, a way to line cards up, a pile emptying, Favors, a specific trasher.
   Before relying on one, check that this board provides that support.
@@ -607,7 +619,10 @@ Things that weaken an engine, to weigh rather than to rule it out:
   buying a missing core engine piece at a harder-to-hit price. Taking a
   copy mainly for denial, ahead of what your deck can use, makes sense when
   the pile is running low and the split could decide whether either deck
-  works or leave the opponent short of something they can't replace. Also
+  works or leave the opponent short of something they can't replace. Don't
+  chase a split on a terminal pile past the permanent Actions (or ending
+  clock) that can actually play it: holding the larger half of a terminal
+  pile without Villages leaves you with the dead cards. Also
   check whether a secondary piece's side effect fights your engine's fuel
   (such as trashing Treasures when your draw requires discarding a
   Treasure).
@@ -714,8 +729,11 @@ it, whether or not the pair appears below.
 
 ### Resources and piles
 
-- **Tokens standing in for a missing piece**: Villagers let terminal draw
-  work on a board with no village. Coffers smooth out awkward prices.
+- **Tokens standing in for a missing piece**: recurring Villagers (earned
+  when played or triggered) can let terminal draw work on a board with no
+  village; one-shot on-gain Villagers only fund a finite number of turns
+  unless you can remove the card or end the game before the bank empties.
+  Coffers smooth out awkward prices.
 - **Piles**: cards that improve as piles empty (City, Animal Fair) pair
   with piles that drain fast: Curses under a junker, cheap piles, cards
   that gain copies of themselves. Cards that take from or return to the
