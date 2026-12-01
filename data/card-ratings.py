@@ -21,18 +21,35 @@ for r in cards:
 if len(sys.argv) < 2:
     sys.exit(__doc__.strip())
 
-print("| Card | Rating | Rank | Kind | Edition |")
-print("| --- | ---: | ---: | --- | --- |")
-missing, shown = [], set()
+SCALES = {
+    ("kingdom", "current"): "Kingdom cards",
+    ("kingdom", "first"): "First-edition cards",
+    ("event-project", "current"): "Events and Projects",
+    ("landmark", "current"): "Landmarks",
+    ("way", "current"): "Ways",
+    ("ally", "current"): "Allies",
+    ("trait", "current"): "Traits",
+    ("prophecy", "current"): "Prophecies",
+}
+missing, shown, groups = [], set(), {}
 for query in sys.argv[1:]:
     found = by_name.get(query.strip().casefold())
     if not found:
         missing.append(query)
     for r in found or []:
-        if id(r) in shown:
-            continue
-        shown.add(id(r))
-        print(f"| {r['name']} | {r['rating']:.1f} | {r['rank']}/{r['of']} | {r['kind']} | {r['edition']} |")
+        if id(r) not in shown:
+            shown.add(id(r))
+            groups.setdefault((r["kind"], r["edition"]), []).append(r)
+width = max((len(r["name"]) for g in groups.values() for r in g), default=0)
+order = list(SCALES) + sorted(set(groups) - set(SCALES))
+for n, scale in enumerate(s for s in order if s in groups):
+    if n:
+        print()
+    group = sorted(groups[scale], key=lambda r: r["rank"])
+    title = SCALES.get(scale, f"{scale[0]} ({scale[1]})")
+    print(f"{title}, best first (rank of {group[0]['of']}):")
+    for r in group:
+        print(f"  {r['name']:<{width}}  {r['rating']:+5.1f}  #{r['rank']}")
 print("\nAverages over all kingdoms, mostly 2-player: a prior, not a verdict. Cards")
 print("within about a point are tied; landscapes have their own scale. A high rating")
 print("never justifies over-buying past your deck's ratios or forcing a card onto a")
