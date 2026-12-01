@@ -227,11 +227,12 @@ If the sweep turns up a new loop, take it back through step 4.
 - **Openings**: the best opening for each split from step 1, with one line
   of reasoning each. If a split leaves nothing worth buying at one price,
   say so.
-- **Buy priorities** for the first two or three shuffles and roughly when
-  to start greening. For a pile both decks need, weigh what the next copy
-  adds to your deck against what the best alternative makes possible.
-  Identify any pile whose split could decide the game (see "Contested
-  piles" in `context/strategy.md`).
+- **Buy priorities** for the first two or three shuffles (including which
+  uncontested payload or passive `+Buy` Projects can wait while core engine
+  pieces are built, and any pile whose split could decide the game — see
+  "Contested piles" in `context/strategy.md`) and roughly when to start
+  greening. For a pile both decks need, weigh what the next copy lets your
+  deck do against what the best alternative makes possible.
 - **Ending**: which piles could empty, who benefits, and how the game ends.
 - **Challenge the pick**: take one more look at the rejected plan with the
   highest ceiling, with every fix the board offers. Most wrong calls come

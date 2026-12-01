@@ -170,8 +170,8 @@ Check the plan against the view, in a line or two, at each of these moments:
 - the opponent's opening is visible (after their second turn), and whenever
   they start buying something outside your plan: don't dismiss it as a
   mistake — check what loop or engine they are building, whether it beats
-  yours or reopens a rejected plan, and whether they are already taking a
-  scarce bottleneck pile you must contest now rather than later;
+  yours or reopens a rejected plan, and whether they are taking a scarce
+  pile you need to start contesting before it runs low;
 - your deck starts drawing itself, so it is time to switch to payload;
 - the deck stalls or misses an important price: check whether this was
   an unlucky hand or a composition problem;

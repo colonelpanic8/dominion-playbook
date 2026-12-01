@@ -597,14 +597,20 @@ Things that weaken an engine, to weigh rather than to rule it out:
 - **Contested piles**: a pile is a bottleneck when the plan needs several
   copies and nothing else on the board does its job (often the sole
   village, primary draw, key multiplier or main VP scaler; on a no-village
-  board, the non-terminal Actions). Compare the next copy with the best
-  other gain. What does each let your deck do next shuffle? How soon can
-  you buy each again? A split matters most when the pile is running low
-  and the last copies could decide whether either deck can carry out its
-  plan. A copy can be worth taking for denial alone if it leaves the
-  opponent short of something they have no way to replace. Also check
-  whether a secondary piece's side effect fights your engine's fuel (such as
-  trashing Treasures when your draw requires discarding a Treasure).
+  board, the non-terminal Actions). Weigh the next copy against the best
+  other gain: can your deck actually use another copy next shuffle (keeping
+  villages, draw and terminals in step), what does the alternative enable,
+  and how soon can you hit each price again? Contesting a piece your deck
+  can use usually beats uncontested payload, passive `+Buy` Projects you
+  won't spend soon, or early Victory cards — those wait while the split
+  doesn't. By contrast, widening a lead on one contested pile rarely beats
+  buying a missing core engine piece at a harder-to-hit price. Taking a
+  copy mainly for denial, ahead of what your deck can use, makes sense when
+  the pile is running low and the split could decide whether either deck
+  works or leave the opponent short of something they can't replace. Also
+  check whether a secondary piece's side effect fights your engine's fuel
+  (such as trashing Treasures when your draw requires discarding a
+  Treasure).
 
 ### Building for one huge turn
 
@@ -849,11 +855,13 @@ it is a dead card in every hand it lands in for the rest of the game. Its
 real cost is the hands it spoils before the game ends, which depends on
 how many shuffles are left and how much each hand needs every card.
 
-- **Weigh early points against further building.** Usually defer the first
-  Province or Duchy if passing on a scarce engine piece would concede a
-  decisive split, or if your draw barely covers the deck you already have.
-  In a fragile engine, an early Victory card can stall several hands. Overturn this default only when a
-  worked ending clock shows you close the game before the drag costs you.
+- **Weigh early points against further building.** Default to deferring
+  your first Province or Duchy while you can still gain a contested engine
+  piece your deck wants (or passing would concede a decisive split), or
+  while your draw barely covers the deck you already have. In a fragile
+  engine, an early Victory card stalls several hands. Overturn this default
+  when a worked ending clock shows you close the game before the drag costs
+  you.
 - **The fewer VP a card gives, the later it pays.** A Province, a Duchy
   and an Estate are the same dead card for 6, 3 and 1 VP. So Duchies wait
   until the end is in sight, and Estates usually wait for the last turn or

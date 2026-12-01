@@ -36,13 +36,18 @@ declined it, name what changes for this copy.
 they start taking an uncontested Kingdom pile or open a new VP route. Say what
 it is building and whether you need the pile or the route.
 
-**Contested piles.** Compare what one more copy does for your next shuffle
-with what the best other gain does. With villages already supplying spare
-Actions, a rare chance to buy draw can be worth more than widening the
-village lead. Give the split more weight when copies may be gone by your
-next chance and who gets them could decide which deck works. Check too that
-a card's side effect doesn't destroy the fuel another engine piece requires
-(e.g. trashing Treasures that your draw card needs to discard).
+**Contested piles.** Weigh what one more copy does for your next shuffle
+against what the best other gain enables, and how soon you can hit each
+price again. Keep engine parts (villages, draw, terminals) in step: a
+contested piece your deck can use usually beats uncontested payload,
+passive `+Buy` Projects you won't spend soon, or early green, while a
+missing core piece (e.g., a rare chance at draw when villages already
+supply spare Actions) usually beats widening a lead on a pile you already
+have enough of. Push a split mainly for denial only when the pile is
+running low and who gets the last copies could decide which deck works.
+Check too that a card's side effect doesn't destroy the fuel another engine
+piece requires (e.g. trashing Treasures that your draw card needs to
+discard).
 
 **Standing and reality checks.**
 - *No scoreboard illusion:* Adjust VP for already-queued output first (active
@@ -74,9 +79,10 @@ the next shuffle and protect something better. Otherwise leave it in the Supply.
 
 **Greening.** Every Victory card — Province, Duchy, or Estate — is a dead card
 that taxes draw and lowers future ceilings. Default to holding off on early
-Provinces and Duchies while passing would concede a decisive split or while
-your deck lacks draw surplus to absorb dead cards, unless a worked ending clock
-shows you close the game before the drag costs you. Taking a Duchy while behind
+Provinces and Duchies while you can still gain a contested engine piece your
+deck wants (or passing would concede a decisive split), or while your deck
+lacks draw surplus to absorb dead cards, unless a worked ending clock shows
+you close the game before the drag costs you. Taking a Duchy while behind
 in engine or gains both clogs your deck and lowers Duchy toward an opponent's
 three-pile finish; prefer deck control or Victory-clearing cards unless the
 points decide an imminent ending.
