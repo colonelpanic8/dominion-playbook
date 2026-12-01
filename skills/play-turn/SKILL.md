@@ -31,7 +31,10 @@ be decided together.
   memory. If something needed is missing, say what you assumed.
 - Decide what this turn is for: building, greening, ending the game, or
   several of these. Name the price or gains it needs (e.g. "$8 + a Buy",
-  "gain 2 villages"). A good draw can make room for both an engine piece
+  "gain 2 villages"). Ground that goal in what your hand already holds plus
+  the **first draw gate** (`outs / cards in draw pile`), not a best-case
+  chain: if the opening draw misses more than half the time, treat the turn
+  as likely to stall. A good draw can make room for both an engine piece
   and a Duchy; a bad one can make the best play a modest gain and a strong
   next hand.
 - Ask what your deck is most short of right now, and let the answer guide
@@ -112,8 +115,13 @@ could change the decision.
   evidence. "I'm clearly ahead: same engine, but mine is thinned and has
   spare draw" is stronger than "I think I'm behind: theirs looks faster,
   but I haven't established its reliability." Judge it as in "Who's
-  ahead" in `context/strategy.md`, mainly from the decks, clocks and
-  control of the ending. Near the end, calculate finishing scores.
+  ahead" in `context/strategy.md`: adjust VP for already-queued output
+  first (active Durations/gainers in play, mats, tokens), then weigh the
+  decks (core draw/village/multiplier splits, thinning, dead-card ratio),
+  clocks and control of the ending. Leading on raw VP while losing the
+  core engine splits usually means you are **behind**, not ahead, and
+  never infer `ahead` from a best-case draw fantasy on the current hand.
+  Near the end, calculate finishing scores.
 - **Deck**: the one thing most likely to stop your deck doing its job next
   shuffle, and whether it is on pace for the plan's payoff before the
   opponent's clock runs out: count the pieces the plan's deck needs
@@ -185,12 +193,18 @@ Summarize the relevant points below, usually in two to four lines:
   and a chance the plan didn't foresee can be worth taking: a price you
   rarely hit, a pile about to run out, a bottleneck pile the opponent is
   contesting (`context/strategy.md`, "Contested piles"), a card the
-  opponent's play made stronger. Equally, don't chase a single pile split
-  past your deck's Action or payload balance. When the pick doesn't address
-  what the deck needs, or isn't what the plan would take, say why in a
-  line. What to avoid is a gain with no reason behind it, such as Silver by
-  default, or a card that is good in general but does nothing for this
-  deck. If no reason holds up, take what the plan says.
+  opponent's play made stronger. When a bottleneck pile (sole draw,
+  village, multiplier, or main gainer) is still being contested, taking
+  from it gets the benefit of the doubt over uncontested payload, passive
+  `+Buy` Projects you won't use for several turns, and early Provinces or
+  Duchies — skipping it swings the split by two copies. Equally, don't
+  chase a single pile split past your deck's Action, draw, or fuel balance,
+  and check that a secondary card's side effect doesn't destroy the fuel
+  your engine needs. When the pick doesn't address what the deck needs, or
+  isn't what the plan would take, say why in a line. What to avoid is a
+  gain with no reason behind it, such as Silver by default, or a card that
+  is good in general but does nothing for this deck. If no reason holds up,
+  take what the plan says.
 - **Terminal check**: before buying or gaining a terminal for its play,
   count one starting Action plus the spare Actions you can reliably get
   before your terminals next shuffle, against the terminals you expect to
@@ -234,17 +248,26 @@ Also:
   changes it (gained to hand, a when-gain effect, a Night card). If the
   comparison shows the plan misread a card, say so and redo the plan.
 - Before a scoring buy, check the endgame (`context/strategy.md`, "Greening
-  and the endgame"). Before gaining a Victory card, weigh its VP against
-  the later hands it will land in, and how much slack the deck has to hit
-  its prices. Being in the endgame doesn't make Estates free: default to
+  and the endgame"). Every Victory card — Province, Duchy, or Estate — is
+  a dead card that taxes draw and lowers future ceilings: default to
+  holding off on early Provinces and Duchies while a contested bottleneck
+  engine pile is still live or while your deck has no draw surplus to
+  absorb dead cards, unless a worked clock shows you close the game first.
+  When trailing in engine or gains, avoid Duchies that both clog your deck
+  and feed the Duchy pile toward an opponent's three-pile finish. Before
+  gaining any Victory card, weigh its VP against the later hands it will
+  land in, and how much slack the deck has to hit its prices. Being in the
+  endgame doesn't make Estates free: default to
   passing (or taking a useful cheap card such as Silver) over gaining an
   Estate into your deck — whether from a spare Buy, leftover $, or a
   cheap gainer — even when Provinces are low. Overturn that default only
   when the Estate stays out of your shuffle (e.g. gained straight to
   Exile, as with Way of the Worm, or Exiled from hand for free), when
   your worked score or pile count shows that exact point wins or saves
-  the game, or when the shuffle count shows it won't be drawn before the
-  game ends (and doesn't feed a low pile the opponent can use to end).
+  the game (covering their plausible high-roll when ahead, or winning on
+  the whiff you need when behind), or when the shuffle count shows it won't
+  be drawn before the game ends (and doesn't feed a low pile the opponent
+  can use to end).
   Watch for compounding: taking "just one" Estate across consecutive
   turns dumps several dead cards into the next shuffle and tanks later
   turns. If your reason is that the card won't be drawn before the game
@@ -261,22 +284,30 @@ Also:
   - if ending the game would win, the default buy or gain is the one that
     most raises your chance of ending it on your next turn or two
     (`context/strategy.md`, "When ending the game would win"). Take an
-    Estate or Duchy instead only when your numbers show the opponent's best
-    next turn beats you without that point, not to widen a lead they
-    already can't overcome;
+    Estate or Duchy instead only when your numbers show that point decides
+    the win, not to widen a lead they already can't overcome;
   - the Penultimate Province Rule and its exceptions, to those numbers;
-  - the opponent's whole next turn: unused extra turns, stored Coffers,
-    Villagers or Favors, cards on mats, the +Buys (including active
-    Durations) and Golds left in their current shuffle, any scaling or
-    alternative VP they can burst across one or two turns, and any negative
-    VP they can inflict on *you* (such as Curses given or Exiled) before
-    ending the game;
+  - the opponent's whole next turn, separating **guaranteed** output
+    (active Durations/gainers in play, unused extra turns, stored Coffers,
+    Villagers or Favors, cards on mats, or a clean deck that draws itself
+    every turn) from **probabilistic** high-rolls (drawing the right five
+    cards from a greened deck, including +Buys and Golds left in their
+    shuffle, scaling/alternative VP bursts, and negative VP they can
+    inflict before ending). When **ahead**, cover their plausible
+    high-roll; when **behind** (or when their average turn already wins),
+    stop playing around their best case — name the whiff you need and
+    maximize your win rate conditional on that whiff (`context/strategy.md`,
+    "Risk and luck");
   - three-pile risk: how many gains each player needs to end the game,
     treating $0 and cheap piles (especially Curses) as emptyable whenever
     opponent's reachable Buys or gainers match the pile count, and avoiding
     dropping or feeding low piles while trailing. Before emptying the second
     pile, use the “Pile endings” check in
-    `skills/play-game/references/live-decisions.md`, even when ahead.
+    `skills/play-game/references/live-decisions.md`, even when ahead. When
+    passing lets the opponent's guaranteed output end and win, check
+    whether a start-of-turn or free gain should empty the final pile
+    directly to lower your Buy-phase `$`/Buy threshold and keep a dead
+    Victory card out of an imminent mid-turn reshuffle.
 - Decide whether to spend or keep Coffers and Villagers for a later price
   point or a bigger turn.
 

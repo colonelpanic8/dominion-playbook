@@ -595,13 +595,20 @@ Things that weaken an engine, to weigh rather than to rule it out:
   green, one more building turn usually costs less than it seems.
 - **Contested piles**: a pile is a bottleneck when the plan needs several
   copies and nothing else on the board does its job (often the sole
-  village, primary draw or main VP scaler; on a no-village board, the
-  non-terminal Actions). When both players want one, start contesting it
-  early — waiting until the rest of your deck is built hands the split
-  away. Conversely, don't chase a single pile split past what your deck's
-  ratios can support: winning a split of terminal draw or extra villages
-  while starving on Actions, draw, or scaling payload stalls your deck and
-  concedes the board's other scarce piles.
+  village, primary draw, key multiplier or main VP scaler; on a no-village
+  board, the non-terminal Actions). Bottleneck splits are zero-sum: skipping
+  one to take uncontested payload, an early Victory card, or a passive `+Buy`
+  Project turns before your deck can spend it swings the split by two copies
+  while the uncontested piles remain available later. When both players want
+  a bottleneck pile, contesting it gets the benefit of the doubt — start
+  early instead of waiting until the rest of your deck is built, and defer it
+  only when your deck's ratios cannot support another copy yet or a worked
+  clock shows you end the game first. Conversely, don't chase a single pile
+  split past what your deck's ratios can support: winning a split of terminal
+  draw or extra villages while starving on Actions, draw, or scaling payload
+  stalls your deck and concedes the board's other scarce piles. Also check
+  whether a secondary piece's side effect fights your engine's fuel (such as
+  trashing Treasures when your draw requires discarding a Treasure).
 
 ### Building for one huge turn
 
@@ -846,10 +853,22 @@ it is a dead card in every hand it lands in for the rest of the game. Its
 real cost is the hands it spoils before the game ends, which depends on
 how many shuffles are left and how much each hand needs every card.
 
+- **Don't green through a live bottleneck split or past your draw surplus.**
+  Provinces and Duchies are dead cards too, not only Estates. Default to
+  holding off on your first Provinces and Duchies while a contested
+  bottleneck pile (sole draw, village, multiplier, or main gainer) is still
+  being split and you can buy or gain from it instead: taking green instead
+  of a contested engine piece swings the split by two copies while clogging
+  your deck. Even after splits settle, check your draw surplus before adding
+  green: a fragile engine that barely draws itself turns one early Province
+  or Duchy into repeated bricked hands. Overturn this default only when a
+  worked ending clock shows you close the game before the drag costs you.
 - **The fewer VP a card gives, the later it pays.** A Province, a Duchy
   and an Estate are the same dead card for 6, 3 and 1 VP. So Duchies wait
   until the end is in sight, and Estates usually wait for the last turn or
-  two.
+  two. Watch Duchies especially when trailing in engine or gains: gaining a
+  Duchy both clogs your deck and lowers the Duchy pile toward an opponent's
+  three-pile finish.
 - **Being in the endgame doesn't make Estates free.** Taking an Estate
   into your deck — with a spare Buy, leftover $2–$3, or a cheap gainer —
   defaults to **no**, even once Provinces are going or only a few remain.
@@ -865,8 +884,9 @@ how many shuffles are left and how much each hand needs every card.
   - **It stays out of your shuffle** (see "Some boards take away the
     cost"), or card count itself scores;
   - **It wins or decides a worked score**: it empties the last pile for
-    the win, or your worked scores show the opponent's best next turn wins
-    without that exact point; or
+    the win, or your worked scores show that exact point decides the win
+    (covering the opponent's plausible high-roll when ahead, or winning on
+    the whiff you need when behind — see "Risk and luck"); or
   - **It won't shuffle in before the end**, verified by a count (below),
     and taking it doesn't feed a low pile the opponent can use to end.
 - **More of the game is left than it feels.** The first Provinces make
@@ -923,18 +943,25 @@ how many shuffles are left and how much each hand needs every card.
   bonus the opponent holds (an Artifact that gives an extra card). Each
   turn the game goes on is another chance for the opponent, and each green
   card you add makes the last Province harder to reach. An Estate or a
-  Duchy beats that only when the worked scores show the opponent's best
-  next turn wins without it. A point that only widens a lead they can't
-  overcome anyway is worth less than a better chance to end. With $5–7 and
-  no way to end, a Duchy is usually right; an Estate rarely is unless that
-  one point decides the score.
-- **Check the opponent's whole next turn**, not just the Province pile:
-  unused extra turns (Seize the Day), stored Coffers, Villagers or Favors,
-  cards on mats, how many +Buys and Golds they have left this shuffle,
-  scaling or alternative VP they can score across one or two turns
-  (multipliers, card-count thresholds, VP-per-gain combos), and any
-  negative VP they can inflict on *you* (such as Curses given or Exiled)
-  before ending the game.
+  Duchy beats that only when the worked scores show that point decides the
+  outcome (covering their plausible high-roll when ahead, or winning on
+  the whiff you need when behind). A point that only widens a lead they
+  can't overcome anyway is worth less than a better chance to end. With
+  $5–7 and no way to end, a Duchy is usually right when ahead or defending
+  an immediate finish; an Estate rarely is unless that one point decides
+  the score.
+- **Check the opponent's whole next turn — and separate guaranteed output
+  from high-rolls.** Look beyond the Province pile: active Durations and
+  gainers already in play, unused extra turns (Seize the Day), stored
+  Coffers, Villagers or Favors, cards on mats, how many +Buys and Golds
+  they have left this shuffle, scaling or alternative VP they can score
+  across one or two turns (multipliers, card-count thresholds, VP-per-gain
+  combos), and any negative VP they can inflict on *you* (such as Curses
+  given or Exiled) before ending the game. Separate what is **guaranteed**
+  (start-of-turn Duration gains, banked tokens, or a clean deck that draws
+  itself every turn) from what requires a **lucky draw** from a greened
+  deck — how you respond depends on whether you are ahead or behind (see
+  "Risk and luck").
 - **Three-pile endings** are a real threat with +Buy, gainers, and cheap
   piles. Count how many gains each player can make to empty the piles; in
   mirrors, the number of gains often matters more than money.
@@ -945,6 +972,11 @@ how many shuffles are left and how much each hand needs every card.
     pile to 1 (handing away a second empty pile) or buying low-VP cards
     from a shrinking pile while trailing an opponent who wants a three-pile
     finish, unless you can win the three-pile yourself.
+  - **When you must end this turn to win**, check start-of-turn or free
+    gains against the imminent reshuffle: if passing lets the opponent's
+    guaranteed output finish you, using a free gain to empty the final pile
+    directly can both lower your Buy-phase `$`/Buy threshold and keep a
+    dead Victory card out of a mid-turn reshuffle.
 - Colony games last longer and change who wants the game to end (see
   "Colony games").
 
@@ -956,19 +988,28 @@ says little: the player who greened first is often behind. Being ahead
 means expecting more points by the time the game ends: the score plus
 each deck's share of what's left.
 
+- **Adjust the score for queued output first**: active Durations/gainers in
+  play, Coffers, Villagers, cards on mats, Favors and the like are output
+  that doesn't show in the VP tally yet. Leading by 5 VP while the opponent
+  has two active gainers in play is already trailing.
 - **Clocks**: when each deck reaches full output (draws its deck, or hits
   $8 with a Buy reliably), and how many points per turn it makes once it
   does. Compare them with "How fast decks are".
 - **Projected split**: the Provinces and other VP left, shared out by each
   deck's rate up to the likely end. Add each share to that player's score.
 - **The same plan on both sides**: compare directly: copies of the key
-  cards, how far the thinning has got, junk taken, turns to the payoff. A
-  shuffle's lead here is a real lead.
-- **Banked resources**: Coffers, Villagers, cards on mats, Favors and the
-  like are output that doesn't show in the deck.
+  cards (draw, villages/multipliers, gainers), how far the thinning has
+  got, dead-card ratio, turns to the payoff. A shuffle's lead — or a clear
+  loss on the core draw/action splits — outweighs a raw VP lead unless a
+  worked clock shows the VP leader closes the game first.
 - **Control of the end**: who can empty the piles or take the last
   Provinces when it suits them. A slower deck that controls the ending can
   be ahead.
+- **First-gate reality check (no ceiling fantasies)**: never infer that you
+  are ahead from a best-case draw chain. Judge your current turn from what
+  your hand already holds plus the probability of the very first draw step
+  (`outs / cards in draw pile`). If the opening draw fails more than half
+  the time, treat the turn as likely to stall, not as your deck's ceiling.
 
 Say how sure the read is and why. A mirror can support a firm assessment
 when one deck has the same capabilities plus better thinning, key pieces
@@ -985,12 +1026,23 @@ Before then, judge position mainly from the decks and their clocks.
 
 ## Risk and luck
 
-Judge ahead or behind as in "Who's ahead", not from the score.
+Judge ahead or behind as in "Who's ahead", not from the score. That
+assessment governs how you model the opponent's next turn as well as your
+own:
 
-- When ahead, cut variance: add a spare village, stop drawing to avoid a
-  bad reshuffle, keep spare draw.
-- When behind, take higher-variance lines. Late in the game, play for the
-  luck you need: if you need both of the last Provinces, go for them.
+- **When ahead, cover their outs and cut variance.** Add a spare village,
+  stop drawing to avoid a bad reshuffle, keep spare draw, and check their
+  plausible high-roll so a single strong reply doesn't steal a won game.
+- **When behind, play to your outs — stop playing around their best case.**
+  If the opponent's average turn already wins, a "safe" move that avoids
+  their best-case punish still loses to both their average turn and their
+  whiff. Explicitly name the realistic whiff you need (missing a key draw,
+  falling short of $8, stalling on green) and choose the line that
+  maximizes your win probability *conditional on that whiff*. Late in the
+  game, play for the luck you need: if you need both of the last Provinces,
+  go for them. Only treat an opponent's finish as un-whiffable when it is
+  **guaranteed** (active start-of-turn Durations, banked tokens, or a clean
+  deck that already draws itself every turn).
 - Player two starts at a disadvantage and can justify a little more risk.
 
 ## Multiplayer (3–6 players)

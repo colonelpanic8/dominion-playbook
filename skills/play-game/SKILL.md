@@ -105,7 +105,10 @@ give its conclusion once, in the argument, not also before the call:
 - `standing` and `read`: the check-in (section 4), when a `NOTES` line asks
   and whenever the position changes your read: how you stand, from far
   behind to far ahead or unclear, then the deck's bottleneck and your
-  response.
+  response. Adjust VP for already-queued output (active Durations, mats,
+  tokens), weigh core engine splits and dead-card ratio ahead of raw VP,
+  and ground the read in the current hand's first draw gate rather than a
+  best-case draw fantasy.
 
 Routine answers carry none of them, and no answer waits on one: under time
 pressure, answer.

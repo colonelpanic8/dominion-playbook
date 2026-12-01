@@ -228,7 +228,9 @@ If the sweep turns up a new loop, take it back through step 4.
   say so.
 - **Buy priorities** for the first two or three shuffles (including when to
   start contesting any bottleneck pile — see "Contested piles" in
-  `context/strategy.md` — rather than waiting until the deck is built), and
+  `context/strategy.md` — rather than waiting until the deck is built, and
+  which uncontested payload or passive `+Buy` Projects should wait until
+  bottleneck splits settle and the deck can actually spend them), and
   roughly when to start greening.
 - **Ending**: which piles could empty, who benefits, and how the game ends.
 - **Challenge the pick**: take one more look at the rejected plan with the

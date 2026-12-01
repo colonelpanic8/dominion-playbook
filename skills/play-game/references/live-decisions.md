@@ -33,31 +33,77 @@ declined it, name what changes for this copy.
 they start taking an uncontested Kingdom pile or open a new VP route. Say what
 it is building and whether you need the pile or the route.
 
+**Bottleneck splits and timing.** When a pile is a contested bottleneck (sole
+draw, village, multiplier, or main gainer both seats want), taking from it gets
+the benefit of the doubt over uncontested payload, passive `+Buy` Projects you
+won't spend for several turns, and your first Provinces or Duchies: skipping a
+live split swings it by two copies while leaving uncontested piles for later.
+Defer a live bottleneck split only when your deck can't yet support another
+copy (Action, draw, or fuel shortage) or a worked clock shows you end the game
+before their engine takes over. Check too that a card's side effect doesn't
+destroy the fuel another engine piece requires (e.g. trashing Treasures that
+your draw card needs to discard).
+
+**Standing and reality checks.**
+- *No scoreboard illusion:* Adjust VP for already-queued output first (active
+  Durations/gainers in play, mats, Coffers, Villagers, Favors). While
+  meaningful points remain, judge standing from deck control (draw,
+  village/multiplier splits, thinning, dead-card ratio) and ending control, not
+  raw VP. Leading in VP while losing core engine splits usually means you are
+  **behind**, not ahead.
+- *No self-fantasies (first-gate check):* Judge a turn from what the current
+  hand already holds plus the first draw gate (`outs / cards in draw pile`). If
+  the very first draw misses more than half the time, treat the turn as likely
+  to stall rather than planning or rating yourself ahead on a multi-step draw
+  ceiling.
+- *No opponent-fantasies (cover outs ahead, play to outs behind):* Separate
+  **guaranteed** opponent output (active Durations, banked tokens/mats, a deck
+  that already draws itself every turn) from **probabilistic** high-rolls
+  (drawing the right five cards from a greened deck). When **ahead**, cover
+  their plausible high-roll and cut variance. When **behind** — or when their
+  average turn already beats you — stop playing around their best case: name
+  the whiff you need from them to win and maximize your win rate conditional on
+  that whiff. Never trade a line that wins if they stumble for a "safe" line
+  that loses even when they whiff.
+
 **Ending a phase.** Before passing, check unused Actions and Buys against the
 plan. Price one more play, including anything it must trash. If a recurring
 effect forces you to trash, name what the next hand can afford to lose. When
 fodder is scarce, spend a spare Buy on a cheap or free card if it can enter
 the next shuffle and protect something better. Otherwise leave it in the Supply.
 
-**Greening and Estates.** Being in the endgame does not make every Victory card
-a good gain: you still have to play the remaining turns without bricking your
-hands or tanking your ceiling. Default to passing (or taking a useful card such
-as Silver) over gaining an Estate into your deck — whether with a spare Buy,
+**Greening.** Every Victory card — Province, Duchy, or Estate — is a dead card
+that taxes draw and lowers future ceilings. Default to holding off on early
+Provinces and Duchies while a contested bottleneck split is still live or while
+your deck lacks draw surplus to absorb dead cards, unless a worked ending clock
+shows you close the game before the drag costs you. Taking a Duchy while behind
+in engine or gains both clogs your deck and lowers Duchy toward an opponent's
+three-pile finish; prefer deck control or Victory-clearing cards unless the
+points decide an imminent ending.
+
+For Estates specifically, default to passing (or taking a useful card such as
+Silver) over gaining an Estate into your deck — whether with a spare Buy,
 leftover $2–$3, or a cheap gainer — even when Provinces are low. Overturn that
 default only when the Estate stays out of your shuffle (e.g. Exiled directly,
 as with Way of the Worm, or Exiled from hand for free), when it ends the game
-or your worked scores show the opponent's best next turn wins without that
-point, or when your shuffle count (draw pile ÷ cards drawn per turn vs. turns
-left at recent Province or pile pace, assuming the longer game when unsure)
-shows it won't shuffle in and it doesn't feed a pile the opponent can empty.
-Don't pad a comfortable lead with Estates when winning means reaching the last
-Province or pile-out, and watch for compounding: "just one" Estate over several
-turns dumps a stack of dead cards into the next shuffle.
+or your worked scores show that exact point decides the win (covering their
+plausible high-roll when ahead, or winning on the whiff you need when behind),
+or when your shuffle count (draw pile ÷ cards drawn per turn vs. turns left at
+recent Province or pile pace, assuming the longer game when unsure) shows it
+won't shuffle in and it doesn't feed a pile the opponent can empty. Don't pad a
+comfortable lead with Estates when winning means reaching the last Province or
+pile-out, and watch for compounding: "just one" Estate over several turns dumps
+a stack of dead cards into the next shuffle.
 
 **Pile endings.** Before emptying the second pile in a two-player game, check
 who gets the next opportunity to end it. For their quickest third pile, count
 the cards left, Buys or gains needed, cost after discounts, and points gained
 by each seat. Compare those requirements with what their deck has shown it can
-produce. A player ahead now can lose on the points in that last pile. When
-either player could end soon, before a setup gain name its first scoring turn
-and compare it with scoring now or keeping the game open.
+produce (distinguishing guaranteed start-of-turn/full-deck output from a
+greened deck that can whiff). A player ahead now can lose on the points in that
+last pile. When passing lets the opponent's guaranteed output end and win, you
+must end this turn to win: check whether using a start-of-turn or free gain to
+empty the final pile directly lowers your Buy-phase `$`/Buy threshold and keeps
+a dead Victory card out of an imminent mid-turn reshuffle. When either player
+could end soon, before a setup gain name its first scoring turn and compare it
+with scoring now or keeping the game open.
