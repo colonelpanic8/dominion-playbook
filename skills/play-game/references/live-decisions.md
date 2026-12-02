@@ -36,7 +36,7 @@ terminals rather than spending remaining Actions on terminals and stranding draw
 +Action) for its play, compare the terminals you expect to draw together with
 your **recurring Actions per turn** (starting Action plus spare Actions from
 villages, multipliers paired with `+1 Action` cards, Durations,
-played/triggered Villager sources, and free plays you can reliably line up) — keep banked one-shot on-gain Villagers separate, and count
+played/triggered Villager sources, and free plays you can reliably line up) — keep banked one-shot on-gain Villagers separate, trace the actual Action count across the sequence (if a tiered or conditional Action source hits 0 Actions before reaching its next Action-giving copy, later copies and extra terminals are unreachable without an external Action source or free-play card — fix that bottleneck instead of adding more terminals or draw), and count
 every terminal with an on-gain bonus as a permanent terminal. With just one
 slot, five-card hands support about one terminal per ten cards, fewer once the
 deck draws. Once your terminals already fill or exceed your recurring Actions,
@@ -71,9 +71,10 @@ in a deck that cannot draw itself does less than draw that finds the payload
 you already own. Overturn that default only when the bonus card itself fixes
 your bottleneck (e.g., unique draw or gaining) or directly closes the game.
 
-**Their deck.** Revisit the plan after the opponent's opening, and whenever
-they start taking an uncontested Kingdom pile or open a new VP route. Say what
-it is building and whether you need the pile or the route.
+**Their deck.** Revisit the plan after the opponent's opening, whenever they
+start taking an uncontested Kingdom pile or open a new VP route, and whenever
+they use a card, Event, or Way your plan dismissed. Say what it actually
+produced for them and whether the same line or pile is open to you.
 
 **Contested piles.** Weigh what one more copy does for your next shuffle
 against what the best other gain enables, and how soon you can hit each
@@ -100,20 +101,25 @@ trashing Treasures that your draw card needs to discard).
   village/multiplier splits, thinning, dead-card ratio) and ending control, not
   raw VP. Leading in VP while losing core engine splits usually means you are
   **behind**, not ahead.
-- *No self-fantasies (first-gate check):* Judge a turn from what the current
-  hand already holds plus the first draw gate (`outs / cards in draw pile`). If
+- *No self-fantasies (first-gate & sudden-death checks):* Judge a turn from
+  what the current hand already holds plus what remains in your draw pile and
+  the first draw gate (`outs / cards in draw pile`), never total deck coins. If
   the very first draw misses more than half the time, treat the turn as likely
-  to stall rather than planning or rating yourself ahead on a multi-step draw
-  ceiling.
+  to stall rather than rating yourself ahead on a ceiling. If the opponent can
+  end and win on their next turn unless they whiff—and you cannot end and win
+  first—you are at most `even`, with equity upper-bounded by
+  `P(close now) + (1 - P(close now)) × P(they whiff)`.
 - *No opponent-fantasies (cover outs ahead, play to outs behind):* Separate
   **guaranteed** opponent output (active Durations, banked tokens/mats, a deck
   that already draws itself every turn) from **probabilistic** high-rolls
-  (drawing the right five cards from a greened deck). When **ahead**, cover
-  their plausible high-roll and cut variance. When **behind** — or when their
-  average turn already beats you — stop playing around their best case: name
-  the whiff you need from them to win and maximize your win rate conditional on
-  that whiff. Never trade a line that wins if they stumble for a "safe" line
-  that loses even when they whiff.
+  (drawing the right five cards from a greened deck). Treat a quiet or setup
+  turn from the opponent (Durations, Exile, banked tokens, or a junk-clearing
+  brick) as queued output that strengthens their next hand, not a stall. When
+  **ahead**, cover their plausible high-roll and cut variance. When **behind**
+  — or when their average turn already beats you — stop playing around their
+  best case: name the whiff you need from them to win and maximize your win
+  rate conditional on that whiff. Never trade a line that wins if they stumble
+  for a "safe" line that loses even when they whiff.
 - *Current bottleneck (don't anchor on earlier reads):* Before repeating a
   prior buy pattern or taking piecemeal VP, re-derive the deck's single current
   bottleneck (draw, recurring Actions, thinning, payload, or closing) from
@@ -121,6 +127,16 @@ trashing Treasures that your draw card needs to discard).
   newer analyst note or current deck count contradicts your prior line, give
   the fresh read the benefit of the doubt unless concrete board math overturns
   it.
+
+**Play order & Ways.** A card you put onto your deck is your very next draw:
+play cantrips and card draw before cards that force you to topdeck from hand (a
+cantrip played after a topdecker just redraws the card you put back; don't
+accept that to fish for a low-probability reveal bonus), and clear a known dead
+top card with a cantrip before multi-card draw. A Way replaces the card's
+entire effect: before taking a Way's flat bonus, check what playing the card
+normally draws or enables against the known remaining deck. Buying any card
+ends Treasure play for the turn: before choosing a Buy, play every Treasure
+you intend to spend (unless holding one for a restriction like Grand Market).
 
 **Ending a phase.** Before passing, check unused Actions and Buys against the
 plan. Price one more play, including anything it must trash. If a recurring
@@ -165,7 +181,9 @@ For Estates specifically, default to passing (or taking a useful card such as
 Silver) over gaining an Estate into your deck — whether with a spare Buy,
 leftover $2–$3, or a cheap gainer — even when Provinces are low. Overturn that
 default only when the Estate stays out of your shuffle (e.g. Exiled directly,
-as with Way of the Worm, or Exiled from hand for free), when it ends the game
+as with Way of the Worm, or Exiled from hand for free), when a Landmark scores
+card copies or unique names (price every spare Buy and $0 gain in net VP before
+passing), when it ends the game
 or your worked scores show that exact point decides the win (covering their
 plausible high-roll when ahead, or winning on the whiff you need when behind),
 or when your shuffle count (draw pile ÷ cards drawn per turn vs. turns left at

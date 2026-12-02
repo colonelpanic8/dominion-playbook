@@ -53,6 +53,12 @@ be decided together.
 
 - Play draw first, so later choices are made with the most information.
   Play villages before terminals as needed to keep Actions.
+- A card you put onto your deck is your next draw: play cantrips and draw
+  before cards that topdeck junk, and clear a known dead top card before
+  multi-card draw.
+- A Way replaces the card's entire effect: before choosing a Way's flat bonus,
+  check what playing the card normally draws or enables against the known
+  remaining deck.
 - Play cards that trash from your hand last, so you've seen the most
   targets. While starting junk remains, don't repeatedly skip or discard
   your early trasher for minor short-term bonuses (such as a couple of VP
