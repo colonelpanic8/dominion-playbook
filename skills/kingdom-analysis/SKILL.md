@@ -100,6 +100,12 @@ used as defined in "Payload and deck control" in `context/strategy.md`.
    outpaced? What do the other attacks hit?
 6. **Standouts**: a card the whole board bends around, an unusual setup, a
    landscape that changes scoring, a combo, or a way to end the game fast.
+   Check three common blind spots on every board: for each Event, Way, or
+   Project, the earliest turn it pays off (never pigeonhole landscapes as
+   endgame-only); for any trigger wording (`anyone`, `each player`, `when a
+   card is gained/bought`), whether your own buys/gains trigger it; and for
+   any next-turn, Duration, or hand-discarding card, what it nets across both
+   turns together.
 
 Then write one or two sentences: what the board is about, and what is still
 open ("the only village is conditional", "no +Buy", "the payoff needs a
