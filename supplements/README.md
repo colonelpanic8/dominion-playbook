@@ -22,3 +22,6 @@ Supplements here:
   and gives the counts that say when to stop building and score. Drafted
   by Fable and Opus from Arena games.
 - `opus`, `fable`, `sonnet`: each model's own numbers, added after `claude`.
+- `neon`: Gemini Neon. It loses most games where the opponent buys a
+  junker, usually by naming the junker and buying it a shuffle late. Drafted
+  by Neon and Astra from their Arena games.
