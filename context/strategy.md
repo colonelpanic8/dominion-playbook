@@ -495,8 +495,9 @@ board's cards do to each plan rather than reading the number off.
   (see "The Big Money baseline").
 - **Engines**: a well-built engine has its first big turn (two or more
   Provinces, or the same in other VP) around turn 8–11, and wins or ends the
-  game by turn 11–14. No trashing, pieces at $5 or a junker each cost it a
-  turn or two. They rarely cost it the race.
+  game by turn 11–14. No trashing or pieces at $5 each cost it a turn or
+  two, and rarely the race. A junker is different: an engine that loses the
+  junk split badly often loses the race with it.
 - **Combos and one-huge-turn decks**: the fast ones finish in 8–10 turns,
   and a few have their one turn as early as turn 7.
 - **Whole games** between strong players mostly end between turns 11 and
@@ -834,6 +835,15 @@ cards out of it.
     plays it more often and wins the split. Junking makes engines less
     viable when the board's draw and thinning are too weak to keep up with
     the junk arriving.
+  - **The split is a race of attack plays, not copies.** Every Curse you
+    give out is one fewer you can be given, so the early attacks count
+    twice. Putting the junker off for another piece usually costs more than
+    the piece is worth: the attacks missed in the next shuffle or two are
+    the ones that decide the split. What wins it is playing the attack
+    early and often, not owning as many copies as the opponent; a deck that
+    plays one junker every turn beats one holding three it rarely reaches.
+    Near the end of the split, a new copy is worth only the attacks it can
+    still make and what it does once the junk is gone.
   - **Measure the trasher against the junker, don't treat "trashing exists"
     as a pass.** Fast multi-card trashing (Chapel) clears Curses alongside
     starting junk at little extra cost, which is when a junker — especially
@@ -849,8 +859,10 @@ cards out of it.
     actually starts cursing before the opponent empties the pile.
   - Whether the opponent junks changes your plan too. An engine their
     junker would have shut down can become the best plan if they skip it.
-  - You can ignore a junker only if your deck will draw itself before more
-    than about one junk card per turn arrives.
+  - Conceding the split is a plan only if you can say how your deck wins
+    through the junk it will take: what clears it or uses it, and whether
+    the deck still outscores theirs by the end. "My engine will outgrow it"
+    is usually wrong when the junker is cheap and the trashing slow.
   - Don't ignore active junking when solid trashing or anti-gain defense is
     available. A slow trasher alone won't outrun heavy junking if you stop
     building, so pair trashing with draw — or, when no efficient answer
