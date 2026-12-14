@@ -240,8 +240,6 @@ so against an opponent who is pushing the pace, skip it and take Provinces and D
 DON'T buy Develop, Scrying Pool or Potion.
 ```
 
-This is longer than a game plan you keep for yourself (`play-game` asks for
-about ten lines), because it was written for another player to follow. What
-carries over is its shape: the loop first, the question to ask before every
-gain, the tricks the cards allow, a target deck given as a direction, and
-judgment calls framed as trade-offs rather than rules.
+This plan was written for another player to follow. It gives the loop first,
+the question to ask before every gain, the tricks the cards allow, a target
+deck to aim for and the trade-offs behind judgment calls.

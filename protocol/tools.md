@@ -41,12 +41,13 @@ not for play, and say so in their description. An agent playing a game must not 
   and the producer's tool description tells agents to give it.
 - `why`, `plan`, `standing`, `read`: what the agent says of its game, for whoever
   follows it. None is needed for an answer to be taken, and a producer never refuses an
-  answer over one; it may keep them, show them or drop them. Each text is at most 40
-  words.
+  answer over one. It may keep them, show them or drop them.
   - `why`: why this answer, with one that buys, gains, trashes or otherwise changes
     the deck for good, passes up a buy, or picks between branches.
-  - `plan`: the deck the agent is building and how it wins. Given once, then whenever
-    it changes.
+  - `plan` gives the detailed game plan and the Kingdom analysis supporting it,
+    including the opening, key interactions, alternatives, gain priorities,
+    when to score and what would change the strategy. Given once, then whenever
+    it changes. The agent can use paragraphs and should respect the clock.
   - `standing`: how its game stands, one of `far behind`, `behind`, `even`, `ahead`,
     `far ahead`, `unclear`. Given with `read`.
   - `read`: what most holds its deck back and what it will do about it.

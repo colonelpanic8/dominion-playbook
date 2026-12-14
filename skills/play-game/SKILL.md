@@ -54,26 +54,30 @@ For a full opening analysis, do these in order:
    If you can't run it, say so in the plan; don't guess ratings from memory,
    and don't let ratings override a worked board interaction or justify
    forcing a card past your deck's ratios.
-3. Before the first decision, share a short game plan: the recommended
-   strategy, opening, and the key game facts that support them.
+3. Turn the analysis into a detailed game plan that another player could
+   follow. Give it in the first requested `plan` (section 3). If the table
+   has no plan field, share it in prose before making the first move.
 
-The first decision looks routine (a $3 or $4 buy), and that is when the
-plan gets skipped; the opening is where the plan matters most. Keep the
-result as a short game plan, about ten lines:
+Even a routine opening buy commits you to a direction. Lead with the deck
+you recommend and how it wins. Then use paragraphs to explain the Kingdom
+analysis behind it. Cover the points that matter on this board.
 
-- the plan and the reason it beats Big Money here, with its loop when it
-  has one: what feeds what, and which side runs short;
-- the opening for each split;
-- the deck you are building toward, in a line: its shape and the
-  balances that matter (e.g. "a village per Smithy, 2 +Buys, Estates
-  gone"), and what it needs first. This is a direction, not an order of
-  buys: each gain is judged from the deck's composition at the time, and draws, prices and the opponent will call for changes;
-- when you start greening;
-- the parts of the plan the analysis was unsure of, and for each the
-  options and what decides between them, by when;
-- the signals that would change the plan (the opponent's attacks or plan,
-  your pace, key or contested piles), each with when it shows and the
-  response.
+- Explain the key interactions, what feeds the deck's loop and where it
+  can stall. Compare it with the strongest alternative, including Big Money
+  when competitive. Use a worked turn or shuffle to support the comparison.
+- Give the opening for your split and why. If the split is unknown,
+  give the choices for each possibility. Explain what you want to see
+  on the first reshuffle.
+- Describe the target deck, the balance it needs (for example, a village
+  per Smithy), the piles worth contesting and the next gains in priority
+  order. Explain how to tell when a different gain is better.
+- Say when to start scoring, how the game is likely to end and which
+  endings favour the opponent.
+- Identify the weakest assumption. For each signal that would change the
+  plan, say what to watch for, when and how to respond.
+
+On a clock, give the opening and winning route first. Add detail as the
+budget permits. Never hold up a move for the report.
 
 `skills/kingdom-analysis/references/example-recruiter-wayfarer.md` ends with a
 plan written in this spirit: ideas and trade-offs, not a list of rules.
@@ -99,9 +103,9 @@ reads it beside your moves. Work a decision out as the levels say, then
 give its conclusion once, in the argument, not also before the call:
 
 - `why`, with a deck change or a choice between branches: what the deck is
-  short of, what you weighed and the pick, in at most 40 words.
-- `plan`: the game plan in a line, with the first `step` after a `NOTES`
-  line asks for it and again whenever you change it.
+  short of, what you weighed and the pick. Keep it brief.
+- `plan`: the detailed plan from section 2 with the first `step` after a
+  `NOTES` line asks for it. Update it when your strategy changes.
 - `standing` and `read`: the check-in (section 4), when a `NOTES` line asks
   and whenever the position changes your read: how you stand, from far
   behind to far ahead or unclear, then the deck's bottleneck and your
@@ -185,7 +189,7 @@ and the response. In it, count the deck you are building toward against
 what you own and name the next piece, in one line: "draw 0 of 3, payload
 1 of 3: the next $5 is draw". Combine it with the gain check when they
 coincide. If nothing changed, a line confirming that is enough. Rewrite
-the compact plan after a material change, or when the previous version is
+the plan after a material change, or when the previous version is
 too far back to follow reliably; say what changed and why.
 
 ## 5. Finish and review
@@ -203,8 +207,8 @@ Keep the report short. Don't write lessons into the repository unless asked.
 
 ## Talking to the operator during play
 
-Keep reports short: the plan once it is made, brief explanations of
-important choices, position check-ins, any change to the plan, and the
+Give the detailed plan once. Keep subsequent reports brief and cover
+important choices, position check-ins, changes to the plan and the
 result. Combine a check-in with a gain explanation when they cover the same
 facts. If the server breaks (errors that aren't about your answer, a
 game that stops advancing), stop and report what you called and what came
